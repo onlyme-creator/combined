@@ -173014,10 +173014,6 @@
     <episode-num system="onscreen">E264</episode-num>
     <premiere lang="en" />
   </programme>
-<programme channel="6a1610bebdf296985fd95603-5fc705e2a2236e002d69f3ba" start="20261226064600 +0000" stop="20261226074400 +0000">
-    <title>Souvenir</title>
-    <desc>Don and Betty renew their love affair while on a business trip to Rome; Peter has a bout of infidelity with an au pair in his building while his wife is away.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-5fc705e2a2236e002d69f3ba" start="20261226074400 +0000" stop="20261226084100 +0000">
     <title>Wee Small Hours</title>
     <desc>Betty tries to meet with Henry Francis again; Don steps up his pursuit of his daughter's former teacher. Don disappoints Conrad Hilton and is forced by a client to fire Salvatore over an unwelcome advance.</desc>
@@ -176879,14 +176875,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_1639650252_0_20250707T180328594Z_21_imageprocessorclient-tvplus-linear-d7c8c765b-kpk6m.jpeg" />
     <rating>
       <value>TV-PG</value>
-    </rating>
-  </programme>
-<programme channel="USBB3500003D6" start="20261226071500 +0000" stop="20261226074500 +0000">
-    <title>Auntie Up</title>
-    <desc>Mallory is crushed when her favorite aunt dies suddenly, but her feelings of sadness turn to anger when family and friends at the funeral seem to be taking Aunt Trudy's death too lightly.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_3858833034_4_20261204T063532085Z_1_imageprocessorclient-tvplus-linear-5c7d889c66-jt5hk.jpeg" />
-    <rating>
-      <value>TV-G</value>
     </rating>
   </programme>
 <programme channel="USBB3500003D6" start="20261226074500 +0000" stop="20261226081500 +0000">
@@ -196328,9 +196316,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226073500 +0100" stop="20261226074500 +0100">
-    <title lang="cs">Zprávy</title>
   </programme>
 <programme channel="Russia.24.cz" start="20261226074500 +0100" stop="20261226080000 +0100">
     <title lang="cs">Pojištění čas</title>
@@ -219726,17 +219711,6 @@
       <value>NR</value>
     </rating>
   </programme>
-<programme start="20261226073000 +0000" stop="20261226074200 +0000" channel="plex.tv.Euronews.plex">
-    <title lang="en">5 Minutes</title>
-    <desc lang="en">News stories of the moment.</desc>
-    <date>2023</date>
-    <category lang="en">News</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/90a58abb-b92e-4884-98ed-4b2524aaed56/Marc_Faron_-_Wurl_Plex_assets_AboutImg_1920x1080_EN.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
 <programme start="20261226074200 +0000" stop="20261226080000 +0000" channel="plex.tv.Euronews.plex">
     <title lang="en">News</title>
     <desc lang="en">International and world news from a European perspective.</desc>
@@ -223817,13 +223791,6 @@
     <rating system="US">
       <value>TV-PG</value>
     </rating>
-  </programme>
-<programme start="20261226073000 +0000" stop="20261226074500 +0000" channel="plex.tv.FRANCE.24.plex">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.media-press-ssl.cloud/cc368af80ecf4d8cbfb33a18cf723055.jpg" />
-    <premiere lang="en" />
   </programme>
 <programme start="20261226074500 +0000" stop="20261226075100 +0000" channel="plex.tv.FRANCE.24.plex">
     <title lang="en">Focus</title>
@@ -281549,31 +281516,6 @@
     <category lang="en">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p32207743_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="Circle.Country.us2" start="20261226071300 +0000" stop="20261226074500 +0000">
-    <title lang="en">Petticoat Junction</title>
-    <sub-title lang="en">Kate's Recipe for Hot Rhubarb</sub-title>
-    <desc lang="en">Kate decides it is time for Betty Jo to put down the books and set out to find a significant other.</desc>
-    <credits>
-      <actor>Bea Benaderet</actor>
-      <actor>Edgar Buchanan</actor>
-      <actor>Jeannine Riley</actor>
-      <director>Jean Yarbrough</director>
-    </credits>
-    <date>1963</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p184444_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E8</episode-num>
-    <previously-shown />  <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-  </programme>
 <programme channel="Circle.Country.us2" start="20261226074500 +0000" stop="20261226081700 +0000">
     <title lang="en">Petticoat Junction</title>
     <sub-title lang="en">The Art Game</sub-title>
