@@ -171458,13 +171458,6 @@
       <value>TVPG</value>
     </rating>
   </programme>
-<programme channel="WNBC-DT.us_locals1" start="20261226063400 +0000" stop="20261226070900 +0000">
-    <title lang="en">News 4 NY at 11</title>
-    <desc lang="en">Local and regional news.</desc>
-    <date>2014</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10513206_b_h10_ae.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
 <programme channel="WNBC-DT.us_locals1" start="20261226070900 +0000" stop="20261226073900 +0000">
     <title lang="en">NBC Nightly News With Tom Llamas</title>
     <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
@@ -174283,10 +174276,6 @@
     <title>Keep Your Friends Close</title>
     <desc>The body of a missing Navy commander is found; Gibbs is ordered to work with a former FBI agent; Bishop and Torres interview convicted investment advisor Albert Hathaway when the victim is linked to his highly publicized trial.</desc>
   </programme>
-<programme channel="6a1610bebdf296985fd95603-66635b07ca7b22f4c3a2d73d" start="20261226061752 +0000" stop="20261226070743 +0000">
-    <title>Who Can I Run To</title>
-    <desc>Andi is presented with an offer to help take Gary down once and for all.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-66635b07ca7b22f4c3a2d73d" start="20261226070743 +0000" stop="20261226075730 +0000">
     <title>All For The D</title>
     <desc>Gary’s savagery continues as he plants a seed in Jordan’s head about Andi, all while screwing Hayden’s girl.</desc>
@@ -174487,10 +174476,6 @@
     <title>What's Done In The Dark</title>
     <desc>After willingly going to the compound, Nancy is put in a troubling situation.</desc>
   </programme>
-<programme channel="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce" start="20261226061200 +0000" stop="20261226070700 +0000">
-    <title>Days Gone Bye</title>
-    <desc>Rick searches for his family after emerging from a coma; Morgan and Duane help teach Rick the new rules for survival.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce" start="20261226070700 +0000" stop="20261226080100 +0000">
     <title>Guts</title>
     <desc>Rick unknowingly causes a group of survivors to be trapped by walkers; Rick must confront an enemy more dangerous than the undead.</desc>
@@ -174618,10 +174603,6 @@
 <programme channel="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce" start="20261227144400 +0000" stop="20261227153800 +0000">
     <title>Prey</title>
     <desc>The Governor chases a fleeing dissenter; while the Governor is gone, a traitor tries to sabotage his plans.</desc>
-  </programme>
-<programme channel="6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f" start="20261226064304 +0000" stop="20261226070738 +0000">
-    <title>Payneful Distance</title>
-    <desc>Janine is in disbelief when C.J. gives her below-average scores on her annual performance evaluation.</desc>
   </programme>
 <programme channel="6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f" start="20261226070738 +0000" stop="20261226073353 +0000">
     <title>Just Payne Trippin</title>
@@ -175230,10 +175211,6 @@
 <programme channel="6a1610bebdf296985fd95603-686ece9798f4de63d27483b9" start="20261227235517 +0000" stop="20261228004738 +0000">
     <title>Hot Zone</title>
     <desc>While surveying the city for damage, scientists unknowingly release a virus causing hallucinations and death.</desc>
-  </programme>
-<programme channel="6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35" start="20261226061258 +0000" stop="20261226070555 +0000">
-    <title>Afterlife</title>
-    <desc>Convicted of a murder he didn't commit, Linden Stiles can either accept execution or become the subject of a military experiment. Choosing to live, he finds himself slowly dehumanized by the alien DNA that has been injected into him.</desc>
   </programme>
 <programme channel="6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35" start="20261226070555 +0000" stop="20261226075852 +0000">
     <title>The Deprogrammers</title>
@@ -207125,18 +207102,6 @@
     <icon src="https://metadata-static.plex.tv/7/gracenote/7d3fad8a2eef37dfb32b1b3e5431803a.jpg" />
     <rating system="US">
       <value>TV-G</value>
-    </rating>
-  </programme>
-<programme start="20261226064100 +0000" stop="20261226070700 +0000" channel="plex.tv.Game.Show.Central.plex">
-    <title lang="en">Mind of a Man</title>
-    <sub-title lang="en">Mind of a Man 1032</sub-title>
-    <desc lang="en">"I'm Here To Educate" Comedian DeRay Davis hosts a game show in which two female contestants, with the help of a celebrity panel, try to figure out what men really think. Celebrity panelists: Naim Lynn, Julia Lillis, Alonzo Bodden.</desc>
-    <date>2014</date>
-    <category lang="en">Daytime TV + Games</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1864-3912/3818955-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1032</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
     </rating>
   </programme>
 <programme start="20261226070700 +0000" stop="20261226073300 +0000" channel="plex.tv.Game.Show.Central.plex">
