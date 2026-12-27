@@ -1,0 +1,44 @@
+name: Combine playlists and guides
+
+on:
+  schedule:
+    - cron: "15 */4 * * *"     # every 4 hours (live-event links expire quickly)
+  workflow_dispatch:            # manual "Run workflow" button
+  push:
+    paths:
+      - combine.py
+
+concurrency:
+  group: combine
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Combine
+        run: python combine.py
+
+      - name: Commit and push results
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u epg.xml epg.xml.gz report.txt
+          git diff --cached --quiet || git commit -m "Auto-update combined playlist and guide"
+          git pull --rebase
+          git push
