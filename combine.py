@@ -44,6 +44,10 @@ MAX_ALTS     = 2
 # 2.  SETTINGS
 # ─────────────────────────────────────────────────────────────────────────────
 
+# Only these two categories appear in the finished playlist.
+TV_GROUP     = "TV"
+LIVE_GROUP   = "Live Events"
+
 OUT_PLAYLIST = "playlist.m3u"
 OUT_EPG      = "epg.xml"
 OUT_EPG_GZ   = "epg.xml.gz"
@@ -100,6 +104,12 @@ def disp(line):
     return line.rsplit(",", 1)[-1].strip() if "," in line else ""
 
 
+def set_group(extinf, group):
+    if 'group-title="' in extinf:
+        return re.sub(r'group-title="[^"]*"', f'group-title="{group}"', extinf, count=1)
+    return re.sub(r"^(#EXTINF:\S+)", rf'\g<1> group-title="{group}"', extinf, count=1)
+
+
 def parse_playlist(text):
     """Yield dicts: extinf line, option lines (#EXTVLCOPT etc.), stream url."""
     lines = [l.strip() for l in text.splitlines()]
@@ -144,6 +154,8 @@ def combine_playlists():
             continue
         for e in parse_playlist(data.decode("utf-8", errors="replace")):
             e["extinf"] = re.sub(r'\s*tvg-chno="[^"]*"', "", e["extinf"])  # numbers clash between repos
+            is_live = attr(e["extinf"], "group-title").strip().lower() == LIVE_GROUP.lower()
+            e["extinf"] = set_group(e["extinf"], LIVE_GROUP if is_live else TV_GROUP)
             key = (e["id"], norm(e["name"]))
             if key not in by_key:
                 by_key[key] = [e]
@@ -158,6 +170,7 @@ def combine_playlists():
                     group.append(e)
                     entries.append(e)
                     added[name] += 1
+    entries.sort(key=lambda e: attr(e["extinf"], "group-title") == LIVE_GROUP)  # TV first, then Live Events
     return entries, added
 
 
