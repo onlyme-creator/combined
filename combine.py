@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""
+combine.py — merges finished playlists + guides from several repos into one.
+
+Sources (edit below): Full, Mirror, and myt1.
+Outputs: playlist.m3u, epg.xml, epg.xml.gz, report.txt
+Runs on GitHub Actions — nothing to run on your desktop.
+"""
+
+import datetime
+import gzip
+import io
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+import requests
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 1.  SOURCES  — order = priority (first one wins when a channel appears twice)
+# ─────────────────────────────────────────────────────────────────────────────
+
+PLAYLIST_SOURCES = [
+    ("Full",   "https://raw.githubusercontent.com/onlyme-creator/full/main/playlist.m3u"),
+    ("Mirror", "https://raw.githubusercontent.com/onlyme-creator/mirror/refs/heads/main/playlist.m3u"),
+    ("myt1",   "https://raw.githubusercontent.com/onlyme-creator/myt1/refs/heads/main/playlist.m3u"),
+    # ← add more ("Name", "raw playlist URL") lines here
+]
+
+EPG_SOURCES = [
+    ("Full",   "https://raw.githubusercontent.com/onlyme-creator/full/main/epg.xml"),
+    ("Mirror", "https://raw.githubusercontent.com/onlyme-creator/mirror/main/epg.xml.gz"),
+    ("myt1",   "https://raw.githubusercontent.com/onlyme-creator/myt1/refs/heads/main/shrunk_epg.xml"),
+    # ← add more ("Name", "raw EPG URL") lines here (.xml or .xml.gz)
+]
+
+# Channels where a second source's DIFFERENT stream is kept as "(Alt)".
+# Every other duplicate is dropped (first source wins).
+ALT_CHANNELS = ["ESPN", "NFL Network"]
+MAX_ALTS     = 2
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 2.  SETTINGS
+# ─────────────────────────────────────────────────────────────────────────────
+
+OUT_PLAYLIST = "playlist.m3u"
+OUT_EPG      = "epg.xml"
+OUT_EPG_GZ   = "epg.xml.gz"
+OUT_REPORT   = "report.txt"
+TIMEOUT      = 90
+MIN_ENTRIES  = 50     # safety net: fewer than this → keep the previous files
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+LOG = []   # (kind, name, status)
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 3.  HELPERS
+# ─────────────────────────────────────────────────────────────────────────────
+
+def fetch(kind, name, url):
+    last = ""
+    for _ in range(2):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+            r.raise_for_status()
+            data = r.content
+            if url.endswith(".gz") or data[:2] == b"\x1f\x8b":
+                data = gzip.decompress(data)
+            LOG.append((kind, name, "OK"))
+            return data
+        except Exception as exc:
+            last = f"{type(exc).__name__}: {str(exc)[:70]}"
+    print(f"  [WARN] {name} {kind}: {last}")
+    LOG.append((kind, name, f"FAILED ({last})"))
+    return None
+
+
+# Programmes that ended more than a day ago are useless; skipping them also
+# stops an out-of-date guide source from padding epg.xml.
+CUTOFF = (datetime.datetime.now(datetime.timezone.utc)
+          - datetime.timedelta(hours=24)).strftime("%Y%m%d%H%M%S")
+
+
+def already_over(stop):
+    return bool(stop) and stop[:14] < CUTOFF
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def attr(line, name):
+    m = re.search(rf'{name}="([^"]*)"', line)
+    return m.group(1) if m else ""
+
+
+def disp(line):
+    return line.rsplit(",", 1)[-1].strip() if "," in line else ""
+
+
+def parse_playlist(text):
+    """Yield dicts: extinf line, option lines (#EXTVLCOPT etc.), stream url."""
+    lines = [l.strip() for l in text.splitlines()]
+    i = 0
+    while i < len(lines):
+        if not lines[i].startswith("#EXTINF"):
+            i += 1
+            continue
+        extinf, opts, url = lines[i], [], ""
+        j = i + 1
+        while j < len(lines):
+            l = lines[j]
+            if not l:
+                j += 1
+            elif l.startswith("#EXTINF"):
+                break
+            elif l.startswith("#"):
+                opts.append(l)
+                j += 1
+            else:
+                url = l
+                j += 1
+                break
+        if url:
+            yield {"extinf": extinf, "opts": opts, "url": url,
+                   "id": attr(extinf, "tvg-id"), "name": disp(extinf)}
+        i = j
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 4.  COMBINE PLAYLISTS
+# ─────────────────────────────────────────────────────────────────────────────
+
+def combine_playlists():
+    entries, by_key = [], {}
+    added = {}
+    alt_norm = {norm(n) for n in ALT_CHANNELS}
+    for name, url in PLAYLIST_SOURCES:
+        print(f"[INFO] playlist: {name}")
+        data = fetch("playlist", name, url)
+        added[name] = 0
+        if data is None:
+            continue
+        for e in parse_playlist(data.decode("utf-8", errors="replace")):
+            e["extinf"] = re.sub(r'\s*tvg-chno="[^"]*"', "", e["extinf"])  # numbers clash between repos
+            key = (e["id"], norm(e["name"]))
+            if key not in by_key:
+                by_key[key] = [e]
+                entries.append(e)
+                added[name] += 1
+            elif norm(e["name"]) in alt_norm:
+                group = by_key[key]
+                if all(e["url"] != g["url"] for g in group) and len(group) <= MAX_ALTS:
+                    label = "(Alt)" if len(group) == 1 else f"(Alt {len(group)})"
+                    # same tvg-id on purpose, so the guide still works on the alt
+                    e["extinf"] = e["extinf"].rsplit(",", 1)[0] + f",{e['name']} {label}"
+                    group.append(e)
+                    entries.append(e)
+                    added[name] += 1
+    return entries, added
+
+
+def write_playlist(entries):
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    header = "#EXTM3U"
+    if "/" in repo:
+        owner, rname = repo.split("/", 1)
+        header += f' x-tvg-url="https://{owner.lower()}.github.io/{rname}/epg.xml.gz"'
+    with open(OUT_PLAYLIST, "w", encoding="utf-8") as fh:
+        fh.write(header + "\n")
+        for e in entries:
+            fh.write(e["extinf"] + "\n")
+            for o in e["opts"]:
+                fh.write(o + "\n")
+            fh.write(e["url"] + "\n")
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 5.  COMBINE GUIDES (only channels that are in the combined playlist)
+# ─────────────────────────────────────────────────────────────────────────────
+
+def combine_epg(wanted):
+    chans, progs, seen, have = {}, [], set(), set()
+    for name, url in EPG_SOURCES:
+        print(f"[INFO] guide: {name}")
+        data = fetch("guide", name, url)
+        if data is None:
+            continue
+        try:
+            for _, el in ET.iterparse(io.BytesIO(data), events=("end",)):
+                if el.tag == "channel":
+                    cid = el.get("id", "")
+                    if cid in wanted and cid not in chans:
+                        chans[cid] = ET.tostring(el, encoding="unicode").strip()
+                    el.clear()
+                elif el.tag == "programme":
+                    cid = el.get("channel", "")
+                    if cid in wanted and not already_over(el.get("stop", "")):
+                        k = (cid, el.get("start"), el.get("stop"))
+                        if k not in seen:
+                            seen.add(k)
+                            have.add(cid)
+                            progs.append(ET.tostring(el, encoding="unicode").strip())
+                    el.clear()
+        except ET.ParseError as exc:
+            print(f"  [WARN] XML problem in {name}: {exc}")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="combine.py">\n'
+           + "\n".join(chans.values()) + "\n" + "\n".join(progs) + "\n</tv>\n")
+    with open(OUT_EPG, "w", encoding="utf-8") as fh:
+        fh.write(xml)
+    with gzip.open(OUT_EPG_GZ, "wt", encoding="utf-8") as fh:
+        fh.write(xml)
+    return chans, len(progs), have
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 6.  REPORT + MAIN
+# ─────────────────────────────────────────────────────────────────────────────
+
+def write_report(entries, added, chans, n_prog, have):
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    live = sum('group-title="Live Events"' in e["extinf"] for e in entries)
+    ids = {e["id"] for e in entries if e["id"]}
+    no_guide = sorted(i for i in ids if i not in have and ".Dummy." not in i)
+    out = [f"Combined build report — {now}", "",
+           f"Entries in playlist : {len(entries)}  ({live} live events, {len(entries) - live} channels)",
+           f"Guide               : {len(chans)} channels, {n_prog} programmes", "",
+           "ENTRIES ADDED PER SOURCE"]
+    out += [f"  {n}: {c}" for n, c in added.items()]
+    out += ["", "SOURCES"] + [f"  [{k}] {n}: {s}" for k, n, s in LOG]
+    out += ["", f"CHANNEL IDS WITH NO CURRENT GUIDE DATA ({len(no_guide)})"]
+    out += [f"  - {i}" for i in no_guide[:100]] or ["  none"]
+    with open(OUT_REPORT, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(out) + "\n")
+
+
+def main():
+    entries, added = combine_playlists()
+    if len(entries) < MIN_ENTRIES:
+        print(f"[ERROR] only {len(entries)} entries — sources look broken. Keeping previous files.")
+        sys.exit(1)
+    write_playlist(entries)
+    chans, n_prog, have = combine_epg({e["id"] for e in entries if e["id"]})
+    write_report(entries, added, chans, n_prog, have)
+    print(f"[DONE] {len(entries)} entries, {len(chans)} guide channels, {n_prog} programmes")
+
+
+if __name__ == "__main__":
+    main()
