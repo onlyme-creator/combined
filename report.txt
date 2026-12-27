@@ -1,12 +1,12 @@
-Combined build report — 2026-12-27 07:50 UTC
+Combined build report — 2026-12-27 15:22 UTC
 
-Entries in playlist : 552  (224 live events, 328 channels)
-Guide               : 295 channels, 18580 programmes
+Entries in playlist : 553  (224 live events, 329 channels)
+Guide               : 295 channels, 22354 programmes
 
 ENTRIES ADDED PER SOURCE
-  Full: 233
+  Full: 251
   Mirror: 241
-  myt1: 78
+  myt1: 61
 
 SOURCES
   [playlist] Full: OK
@@ -16,7 +16,7 @@ SOURCES
   [guide] Mirror: OK
   [guide] myt1: OK
 
-CHANNEL IDS WITH NO CURRENT GUIDE DATA (69)
+CHANNEL IDS WITH NO CURRENT GUIDE DATA (65)
   - 5c5c2b9d8002db3c3e0b1c6d
   - 5d51ddf0369acdb278dfb05e
   - 6176fd25e83a5f0007a464c9
@@ -35,12 +35,9 @@ CHANNEL IDS WITH NO CURRENT GUIDE DATA (69)
   - 68758038552299d2b08162e3
   - 68e8fd7c3ede4398bc69af93
   - 693bf37b75432d022c85ef01
-  - A.and.E.HD.East.us2
   - ABC.National.Feed.us2
   - Antenna.TV.us2
-  - BET.HD.us2
   - BET.Her.us2
-  - Bounce.TV.us2
   - Bravo.HD.us2
   - CBS (WTVR) Richmond, VA HD.us
   - CBS.Streaming.SD.East.feed.us2
@@ -49,7 +46,6 @@ CHANNEL IDS WITH NO CURRENT GUIDE DATA (69)
   - FS2.HD.us2
   - Freeform.us
   - Grit.us2
-  - HBO.Comedy.HD.us2
   - HBO.West.us2
   - HBO2.HD.us2
   - ION.Television.HD.us2
