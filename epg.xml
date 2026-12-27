@@ -1379,35 +1379,6 @@
     <display-name>BET x Tyler Perry Comedy</display-name>
     <icon src="https://images.pluto.tv/channels/666b265722acab000885c6aa/colorLogoPNG.png" />
   </channel>
-<programme channel="PBS.KIDS.HD.us2" start="20261226063000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Arthur's Perfect Christmas</title>
-    <desc lang="en">Arthur and his family prepare gifts and parties to celebrate Christmas, Hanukkah, Kwanzaa and Baxter Day.</desc>
-    <credits>
-      <actor>Michael Yarmush</actor>
-      <actor>Oliver Grainger</actor>
-      <actor>Bruce Dinsmore</actor>
-    </credits>
-    <date>2000</date>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Special</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p207336_b_h10_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>Uc</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
 <programme channel="PBS.KIDS.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Weather Hunters</title>
     <sub-title lang="en">No Snow Snow Day</sub-title>
@@ -11421,25 +11392,6 @@
     </rating>
     <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
       <value>K16</value>
-    </rating>
-  </programme>
-<programme channel="BUZZR.Stream.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Super Password</title>
-    <desc lang="en">Like the 1960s version, two contestants, each teamed with a celebrity partner, compete in a word-association game. One player tries to guess a word based on clues offered by his or her partner. The game is timed, and if the clue-giver inadvertently says part of the word, a buzzer sounds and that round is lost. The team with the most points at the end of the round gets to go on to a fast-paced bonus round called Cashword.</desc>
-    <credits>
-      <actor>Bert Convy</actor>
-    </credits>
-    <date>1984</date>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p13918963_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
     </rating>
   </programme>
 <programme channel="BUZZR.Stream.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -24270,51 +24222,6 @@
       <value>12</value>
     </rating>
   </programme>
-<programme channel="COZI.TV.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The Nanny</title>
-    <sub-title lang="en">Oy Vey, You're Gay</sub-title>
-    <desc lang="en">C.C. (Lauren Lane) is annoyed when Maxwell (Charles Shaughnessy) hires a gorgeous publicist (Catherine Oxenberg) to help him with his image.</desc>
-    <credits>
-      <actor>Fran Drescher</actor>
-      <actor>Charles Shaughnessy</actor>
-      <actor>Lauren Lane</actor>
-      <director>Dorothy Lyman</director>
-    </credits>
-    <date>1995</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7893106_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3 E7</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>7 år</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-  </programme>
 <programme channel="COZI.TV.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">The Nanny</title>
     <sub-title lang="en">The Party's Over</sub-title>
@@ -29584,45 +29491,6 @@
     </rating>
     <rating system="Canadian Parental Rating">
       <value>G</value>
-    </rating>
-  </programme>
-<programme channel="HLN.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Forensic Files</title>
-    <sub-title lang="en">Body of Evidence</sub-title>
-    <desc lang="en">Police exhume the body of Karla Brown, murdered in her home in 1978, to study bite wounds, which eventually lead to the killer.</desc>
-    <credits>
-      <actor>Peter Thomas</actor>
-    </credits>
-    <date>1999</date>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Medical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p439881_b_h8_bc.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E8</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K12</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Film &amp; Publication Board">
-      <value>13</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>A14</value>
-    </rating>
-    <rating system="UK Content Provider">
-      <value>PG</value>
     </rating>
   </programme>
 <programme channel="HLN.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -35246,16 +35114,6 @@
       <value>G</value>
     </rating>
   </programme>
-<programme channel="ESPNEWS.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Slippery Stairs</title>
-    <sub-title lang="en">Atlantic City, N.J</sub-title>
-    <desc lang="en">Watch the Great American Events.</desc>
-    <date>2025</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p17202205_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E4</episode-num>
-    <previously-shown /></programme>
 <programme channel="ESPNEWS.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Bike Polo Championship</title>
     <desc lang="en">The best Bike Polo Teams in the Country compete in New York City and California with bragging rights on the line, in the Bike Polo Championship presented by Legacy Pro Sports.</desc>
@@ -37959,22 +37817,6 @@
     <category lang="en">Football</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0039QCSK.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="NBA.TV.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
 <programme channel="NBA.TV.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Full Court</title>
     <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
@@ -40181,30 +40023,6 @@
     <category lang="en">Card games</category>
     <icon src="http://dtil.tmsimg.com/assets/p14772098_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="Game.Show.Network.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Jeopardy!</title>
-    <desc lang="en">The Emmy-winning quiz show features a unique answer-and-question format.</desc>
-    <credits>
-      <actor>Alex Trebek</actor>
-    </credits>
-    <date>2020</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p184056_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S37 E64</episode-num>
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-  </programme>
 <programme channel="Game.Show.Network.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Jeopardy!</title>
     <desc lang="en">The Emmy-winning quiz show features a unique answer-and-question format.</desc>
@@ -45912,65 +45730,6 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-<programme channel="USA.Network.HD.us2" start="20261226064000 +0000" stop="20261226072800 +0000">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Not Like This</sub-title>
-    <desc lang="en">Chief Boden leads the fight to keep the firehouse open; an emergency call to an apartment structure puts the squad in harm's way; Dawson receives life-changing news.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Charlie Barnett</actor>
-      <director>Alex Chapple</director>
-    </credits>
-    <date>2013</date>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Action</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9257455_b_h8_bh.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E10</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>18</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K12</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>16</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>12</value>
-    </rating>
-    <rating system="Arcom">
-      <value>-10</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>16</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>15 år</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>14</value>
-    </rating>
-  </programme>
 <programme channel="USA.Network.HD.us2" start="20261226072800 +0000" stop="20261226081500 +0000">
     <title lang="en">Chicago Fire</title>
     <sub-title lang="en">Shoved in My Face</sub-title>
@@ -50555,37 +50314,6 @@
     </rating>
     <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
       <value>ATP</value>
-    </rating>
-  </programme>
-<programme channel="Syfy.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The Twilight Zone</title>
-    <sub-title lang="en">Nightmare as a Child</sub-title>
-    <desc lang="en">A teacher returns to her apartment to find a child waiting for her.</desc>
-    <credits>
-      <actor>Terry Burnham</actor>
-      <actor>Shepperd Strudwick</actor>
-      <actor>Janice Rule</actor>
-      <director>Alvin Ganzer</director>
-    </credits>
-    <date>1960</date>
-    <category lang="en">Series</category>
-    <category lang="en">Anthology</category>
-    <category lang="en">Science fiction</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Thriller</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895478_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E29</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
     </rating>
   </programme>
 <programme channel="Syfy.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -55939,31 +55667,6 @@
     <star-rating system="TMS">
       <value>5.0/10</value>
     </star-rating>
-  </programme>
-<programme channel="truTV.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Impractical Jokers: Inside Jokes</title>
-    <sub-title lang="en">Uncool and the Gang</sub-title>
-    <desc lang="en">Sal's fear when Joe poured water in his mouth, blindfolded; the punishment that had producers so scared, they doubled security.</desc>
-    <credits>
-      <actor>Joe Gatto</actor>
-      <actor>James "Murr" Murray</actor>
-      <actor>Sal Vulcano</actor>
-    </credits>
-    <date>2017</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p16488847_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E26</episode-num>
-    <previously-shown />  <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
   </programme>
 <programme channel="truTV.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Impractical Jokers: Inside Jokes</title>
@@ -66850,54 +66553,6 @@
     <star-rating system="TMS">
       <value>5.0/10</value>
     </star-rating>
-  </programme>
-<programme channel="Comedy.Central.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">South Park</title>
-    <sub-title lang="en">Red Sleigh Down</sub-title>
-    <desc lang="en">Helped by Santa Claus, Mr. Hankey, and Jesus, Cartman tries to bring the Christmas spirit to the downtrodden people of Iraq; Jimmy sings his favorite holiday song.</desc>
-    <credits>
-      <actor>Trey Parker</actor>
-      <actor>Matt Stone</actor>
-      <actor>Mona Marshall</actor>
-      <director>Trey Parker</director>
-    </credits>
-    <date>2002</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p184338_b_h8_av.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S6 E17</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVMA</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>16</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>18+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>18+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>16</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>19</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>18</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>15 år</value>
-    </rating>
   </programme>
 <programme channel="Comedy.Central.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">South Park</title>
@@ -79302,65 +78957,6 @@
     <star-rating system="TMS">
       <value>4.0/10</value>
     </star-rating>
-  </programme>
-<programme channel="FXX.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">'Tis the 30th Season</sub-title>
-    <desc lang="en">After a failed Black Friday shopping spree, Marge is determined to fix Christmas; Homer and the kids surprise Marge with a vacation to a Florida resort.</desc>
-    <credits>
-      <actor>Dan Castellaneta</actor>
-      <actor>Julie Kavner</actor>
-      <actor>Nancy Cartwright</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p183872_b_h8_ap.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S30 E10</episode-num>
-    <previously-shown />  <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>12</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Film &amp; Publication Board">
-      <value>13</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K7</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="UK Content Provider">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Arcom">
-      <value>-10</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
   </programme>
 <programme channel="FXX.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">The Simpsons</title>
@@ -105485,46 +105081,6 @@
       <value>A14</value>
     </rating>
   </programme>
-<programme channel="Disney.Channel.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Big City Greens</title>
-    <sub-title lang="en">Elevator Action; Bad Influencer</sub-title>
-    <desc lang="en">Gloria gets stuck on an elevator with the Greens; Remy falls under the sway of an internet influencer.</desc>
-    <credits>
-      <actor>Chris Houghton</actor>
-      <actor>Artemis Pebdani</actor>
-      <actor>Marieve Herington</actor>
-      <director>Monica Ray</director>
-    </credits>
-    <date>2019</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14788469_b_h8_by.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVY7</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>12</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="Disney.Channel.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Big City Greens</title>
     <sub-title lang="en">Reckoning Ball; Clubbed</sub-title>
@@ -110349,46 +109905,6 @@
       <value>AL</value>
     </rating>
   </programme>
-<programme channel="Disney.XD.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Hannah Montana</title>
-    <sub-title lang="en">Papa's Got a Brand New Friend</sub-title>
-    <desc lang="en">Hannah searches for a replacement for her injured choreographer; Oliver is too scared to break up with his girlfriend.</desc>
-    <credits>
-      <actor>Miley Cyrus</actor>
-      <actor>Billy Ray Cyrus</actor>
-      <actor>Emily Osment</actor>
-    </credits>
-    <date>2009</date>
-    <category lang="en">Series</category>
-    <category lang="en">Children</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185932_b_h10_al.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3 E9</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>0</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>7</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="Disney.XD.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Hannah Montana</title>
     <sub-title lang="en">Cheat It</sub-title>
@@ -115008,34 +114524,6 @@
       <value>AL</value>
     </rating>
   </programme>
-<programme channel="MeTV.Toons.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Challenge of the Super Friends</title>
-    <sub-title lang="en">Trial of the Super Friends</sub-title>
-    <desc lang="en">The Legion of Doom puts Batman and Robin, Wonder Woman and the Green Lantern on trial.</desc>
-    <credits>
-      <actor>Danny Dark</actor>
-      <actor>Olan Soule</actor>
-      <actor>Shannon Farnon</actor>
-    </credits>
-    <date>1978</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Fantasy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p351220_b_h11_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
 <programme channel="MeTV.Toons.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Challenge of the Super Friends</title>
     <sub-title lang="en">The Monolith of Evil</sub-title>
@@ -117539,48 +117027,6 @@
     </rating>
     <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>L</value>
-    </rating>
-  </programme>
-<programme channel="Cartoon.Network.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Rick and Morty</title>
-    <sub-title lang="en">Claw and Hoarder: Special Ricktim's Morty</sub-title>
-    <desc lang="en">Morty gets a dragon in this one broh. It's a wild ride broh.</desc>
-    <credits>
-      <actor>Justin Roiland</actor>
-      <actor>Sarah Chalke</actor>
-      <actor>Spencer Grammer</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10376284_b_h8_ai.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E4</episode-num>
-    <previously-shown />  <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>16</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>16</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>19</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>16</value>
     </rating>
   </programme>
 <programme channel="Cartoon.Network.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -126177,30 +125623,6 @@
       <value>14+</value>
     </rating>
   </programme>
-<programme channel="Boomerang.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The New Adventures of Captain Planet</title>
-    <sub-title lang="en">Jail House Flock</sub-title>
-    <desc lang="en">The tables turn on the Planeteers when Hoggish Greedly secures a legal permit from the Army Corps of Engineers to build over precious wetlands and the authorities arrest Captain Planet; the team must stop Greedly while being hunted as fugitives.</desc>
-    <credits>
-      <actor>David Coburn</actor>
-      <actor>Margot Kidder</actor>
-      <actor>LeVar Burton</actor>
-    </credits>
-    <date>1994</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Environment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p502687_b_h10_ad.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E17</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVY7</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C8</value>
-    </rating>
-  </programme>
 <programme channel="Boomerang.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">What's New Scooby-Doo?</title>
     <sub-title lang="en">A Scooby-Doo Christmas</sub-title>
@@ -134591,53 +134013,6 @@
       <value>6</value>
     </rating>
   </programme>
-<programme channel="Nickelodeon.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Friends</title>
-    <sub-title lang="en">The One With the Creepy Holiday Card</sub-title>
-    <desc lang="en">Ross' new girlfriend wants to put their photograph on Christmas cards; Rachel eyes Joey as a possible partner.</desc>
-    <credits>
-      <actor>Jennifer Aniston</actor>
-      <actor>Courteney Cox Arquette</actor>
-      <actor>Lisa Kudrow</actor>
-      <director>Gary Halvorson</director>
-    </credits>
-    <date>2001</date>
-    <category lang="en">Series</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892602_b_h11_aq.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S8 E11</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>A</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>7 år</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-  </programme>
 <programme channel="Nickelodeon.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Friends</title>
     <sub-title lang="en">The One With Christmas in Tulsa</sub-title>
@@ -139950,104 +139325,6 @@
     </rating>
     <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
       <value>ATP</value>
-    </rating>
-  </programme>
-<programme channel="Nick.Jr.HD.us2" start="20261226065100 +0000" stop="20261226071500 +0000">
-    <title lang="en">PAW Patrol</title>
-    <sub-title lang="en">All-Star Pups!; Pups Save Sports Day</sub-title>
-    <desc lang="en">The pups play kickball against Raimondo's team, until an eagle steals the ball; the All-Star pups are ready to compete in the summer sports day when Daring Danny X turns the field into an ice rink.</desc>
-    <credits>
-      <actor>Elijha Hammill</actor>
-      <actor>Max Calinescu</actor>
-      <actor>Drew Davis</actor>
-      <director>Jamie Whitney</director>
-    </credits>
-    <date>2016</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Educational</category>
-    <category lang="en">Adventure</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10077400_b_h8_de.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3 E17</episode-num>
-    <previously-shown />  <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>0</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>0</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
-<programme channel="Nick.Jr.HD.us2" start="20261226071500 +0000" stop="20261226073900 +0000">
-    <title lang="en">PAW Patrol</title>
-    <sub-title lang="en">Pups Save the Treats; Pups Get a Lift</sub-title>
-    <desc lang="en">Mr. Porter's van full of puppy food and treats slides on the ice; the PAW Patrol comes to the rescue when Katie and her cat are trapped on a ski lift.</desc>
-    <credits>
-      <actor>Owen Mason</actor>
-      <actor>Tristan Samuel</actor>
-      <actor>Gage Munroe</actor>
-      <director>Jamie Whitney</director>
-    </credits>
-    <date>2013</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Educational</category>
-    <category lang="en">Adventure</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10077400_b_h8_de.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E9</episode-num>
-    <previously-shown />  <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>0</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>7</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
     </rating>
   </programme>
 <programme channel="Nick.Jr.HD.us2" start="20261226073900 +0000" stop="20261226080400 +0000">
@@ -146450,56 +145727,6 @@
     </rating>
     <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>AL</value>
-    </rating>
-  </programme>
-<programme channel="Nicktoons.us2" start="20261226070000 +0000" stop="20261226072500 +0000">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">It's a SpongeBob Christmas!</sub-title>
-    <desc lang="en">SpongeBob inadvertently helps Plankton get all the citizens of Bikini Bottom on Santa's naughty list.</desc>
-    <credits>
-      <actor>Tom Kenny</actor>
-      <actor>Bill Fagerbakke</actor>
-      <actor>Rodger Bumpass</actor>
-    </credits>
-    <date>2012</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p184854_b_h10_bi.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S8 E26</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVY7</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Film &amp; Publication Board">
-      <value>A</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K7</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>7</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
     </rating>
   </programme>
 <programme channel="Nicktoons.us2" start="20261226072500 +0000" stop="20261226075000 +0000">
@@ -159599,31 +158826,6 @@
       <value>5.0/10</value>
     </star-rating>
   </programme>
-<programme channel="VH1.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Nick Cannon Presents: Wild 'n Out</title>
-    <sub-title lang="en">Freddie Gibbs</sub-title>
-    <desc lang="en">Nick Cannon and Freddie Gibbs battle it out in games: Baby Daddy Baby Mama, Are You Smarter Than A Rapper, Kick'Em Out The Classroom, and the Wildstyle battle; Freddie Gibbs performs "Big Boss Rabbi.".</desc>
-    <credits>
-      <actor>Nick Cannon</actor>
-    </credits>
-    <date>2021</date>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185468_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S16 E13</episode-num>
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>14</value>
-    </rating>
-  </programme>
 <programme channel="VH1.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Nick Cannon Presents: Wild 'n Out</title>
     <sub-title lang="en">Kirk &amp; Rasheeda; Money Mo</sub-title>
@@ -162323,27 +161525,6 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-<programme channel="Fuse.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Funniest Pets &amp; People</title>
-    <sub-title lang="en">Ups and Downs</sub-title>
-    <desc lang="en">Max the Amazing performs his now you see me, now you don't jumping trick; bride falls off chair after kiss; squirrel in the window.</desc>
-    <credits>
-      <actor>Rob Paulsen</actor>
-    </credits>
-    <date>2007</date>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Animals</category>
-    <category lang="en">Pets</category>
-    <icon src="http://dtil.tmsimg.com/assets/p12515049_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E103</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
 <programme channel="Fuse.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Life's Funniest Moments</title>
     <sub-title lang="en">Hot Off the Press</sub-title>
@@ -164396,38 +163577,6 @@
     <rating system="Kijkwijzer">
       <value>AL</value>
     </rating>
-  </programme>
-<programme channel="AXS.TV.us2" start="20261226053000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Clambake</title>
-    <desc lang="en">A wealthy young man, Scott Heyward (Elvis Presley) wants to experience life outside his privileged upbringing. When he meets Tom Wilson (Will Hutchins), an earnest water-skiing instructor, Scott offers to trade places with him. As Tom warms up to the good life, Scott gets used to a less luxurious existence and falls for Dianne Carter (Shelley Fabares), who, ironically, is hoping to meet a rich man. Sticking to his humble guise, Scott tries to woo Dianne without the benefit of his true status.</desc>
-    <credits>
-      <actor>Elvis Presley</actor>
-      <actor>Shelley Fabares</actor>
-      <actor>Will Hutchins</actor>
-      <director>Arthur Nadel</director>
-    </credits>
-    <date>1967</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p2552_v_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="British Board of Film Classification">
-      <value>U</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Ontario Film Authority">
-      <value>F</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>4.0/10</value>
-    </star-rating>
   </programme>
 <programme channel="AXS.TV.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">The Big Interview With Dan Rather</title>
@@ -166965,29 +166114,6 @@
     </rating>
     <rating system="Canadian Parental Rating">
       <value>PG</value>
-    </rating>
-  </programme>
-<programme channel="INSP.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Tales of Wells Fargo</title>
-    <sub-title lang="en">The Hand that Shook the Hand</sub-title>
-    <desc lang="en">An incoming stage has problems with a drunken, violent passenger who turns out to be the boxer John L. Sullivan.</desc>
-    <credits>
-      <actor>Dale Robertson</actor>
-      <actor>Vito Scotti</actor>
-      <actor>I. Stanford Jolley</actor>
-      <director>William Witney</director>
-    </credits>
-    <date>1961</date>
-    <category lang="en">Series</category>
-    <category lang="en">Western</category>
-    <category lang="en">Drama</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10070534_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S5 E20</episode-num>
-    <previously-shown />  <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
     </rating>
   </programme>
 <programme channel="INSP.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -169765,13 +168891,6 @@
       <value>G</value>
     </rating>
   </programme>
-<programme channel="WCBS-DT.us_locals1" start="20261226063500 +0000" stop="20261226073500 +0000">
-    <title lang="en">Better Together: Celebrate the Season</title>
-    <date>2024</date>
-    <category lang="en">Special</category>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28956553_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
 <programme channel="WCBS-DT.us_locals1" start="20261226073500 +0000" stop="20261226080500 +0000">
     <title lang="en">Funny You Should Ask</title>
     <desc lang="en">Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.</desc>
@@ -171458,18 +170577,6 @@
       <value>TVPG</value>
     </rating>
   </programme>
-<programme channel="WNBC-DT.us_locals1" start="20261226070900 +0000" stop="20261226073900 +0000">
-    <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
-    <credits>
-      <actor>Tom Llamas</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30141511_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E334</episode-num>
-    <previously-shown /></programme>
 <programme channel="WNBC-DT.us_locals1" start="20261226073900 +0000" stop="20261226083000 +0000">
     <title lang="en">NBC Nightly News: Great Americans</title>
     <desc lang="en">Americans who have positively impacted their communities discuss how our country contributed to their success.</desc>
@@ -172642,31 +171749,6 @@
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003MB61M.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
-  </programme>
-<programme channel="WABC-DT.us_locals1" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Jeopardy!</title>
-    <desc lang="en">The Emmy-winning quiz show features a unique answer-and-question format.</desc>
-    <credits>
-      <actor>Ken Jennings</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p184056_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S43 E75</episode-num>
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
   </programme>
 <programme channel="WABC-DT.us_locals1" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Jeopardy!</title>
@@ -174100,10 +173182,6 @@
     <title>Transference</title>
     <desc>Desperate to relinquish Lasher, Rowan reaches out to her extended Mayfair family for help; Rowan must trust their unique process, a sacred ritual; Sip's search for answers takes him back to the Talamasca.</desc>
   </programme>
-<programme channel="6a1610bebdf296985fd95603-624c37af6281708eabbbe26b" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title>Nerlens Noel &amp; Gabby Douglas</title>
-    <desc>Nerlens Noel on switching teams and feet sizes while offering some interesting relationship advice; Gabby Douglas on why gymnasts are so short, what it takes to be an actor and about where she keeps her gold medals safe.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-624c37af6281708eabbbe26b" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title>Lamar Odom &amp; Johnny Manziel</title>
     <desc>Lamar Odom on growing up in Queens, winning championships, and his current state of mind; Johnny Manziel on his college and pro career, his comeback story, and farting in the tub.</desc>
@@ -174603,10 +173681,6 @@
 <programme channel="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce" start="20261227144400 +0000" stop="20261227153800 +0000">
     <title>Prey</title>
     <desc>The Governor chases a fleeing dissenter; while the Governor is gone, a traitor tries to sabotage his plans.</desc>
-  </programme>
-<programme channel="6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f" start="20261226070738 +0000" stop="20261226073353 +0000">
-    <title>Just Payne Trippin</title>
-    <desc>The family has trouble adjusting to Jazmine's new found independence.</desc>
   </programme>
 <programme channel="6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f" start="20261226073353 +0000" stop="20261226075828 +0000">
     <title>The Loan Ranger</title>
@@ -175556,10 +174630,6 @@
     <title>Akeelah and the Bee</title>
     <desc>A young girl from South Los Angeles competes to for a place in the National Spelling Bee.</desc>
   </programme>
-<programme channel="6a1610bebdf296985fd95603-65282a6091e77473f1a44ff2" start="20261226063237 +0000" stop="20261226072355 +0000">
-    <title>Atlanta Homicide - Murder on the DL</title>
-    <desc>When U.S. Air Force veteran John Ray is found beaten and stabbed to death in his apartment, the crime scene looks like a random robbery. But Quinn and Velazquez look further into the secretive life of Ray and find that the murder was anything but random.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-65282a6091e77473f1a44ff2" start="20261226072355 +0000" stop="20261226081805 +0000">
     <title>Payback - Blood on the Block</title>
     <desc>After months of arguing, tensions between two families come to a head when a fight ends in a fatal stabbing. Investigators must dissect conflicting accounts to figure out if the stabbing was in self-defense or a purposeful attack.</desc>
@@ -175844,10 +174914,6 @@
     <title>The Stranger</title>
     <desc>A mysterious man's arrival in a small Canadian town plunges the community into a bloodbath.</desc>
   </programme>
-<programme channel="6a1610bebdf296985fd95603-63506e7747b2355a27e76e7f" start="20261226063039 +0000" stop="20261226073146 +0000">
-    <title>Winter's Fortress</title>
-    <desc>Experience the hostile and bitterly cold ecosystems of the Alps. From NATURE.</desc>
-  </programme>
 <programme channel="6a1610bebdf296985fd95603-63506e7747b2355a27e76e7f" start="20261226073146 +0000" stop="20261226083254 +0000">
     <title>Canada: Surviving the Wild North</title>
     <desc>Journey from Canada’s Arctic to the boreal forest to see how animals survive in the North.</desc>
@@ -176071,10 +175137,6 @@
 <programme channel="6a1610bebdf296985fd95603-67ddc2c01d30518241f9249d" start="20261227221449 +0000" stop="20261228000317 +0000">
     <title>Hotel Artemis</title>
     <desc>Alvin and Lance, his girlfriend’s brother, leave the city behind to spend the summer of 1988 repainting traffic lines on a desolate country highway, bickering and joking their way into an unlikely friendship.</desc>
-  </programme>
-<programme channel="6a1610bebdf296985fd95603-623d9b0370560b72147a994a" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title>Thanks For The Ticket</title>
-    <desc>Tony gets caught on the Bae Cam with another woman while Devin and Ebony battle it out in a bake off.</desc>
   </programme>
 <programme channel="6a1610bebdf296985fd95603-623d9b0370560b72147a994a" start="20261226073000 +0000" stop="20261226100000 +0000">
     <title>Nobody's Fool</title>
@@ -176471,10 +175533,6 @@
 <programme channel="6a1610bebdf296985fd95603-678819cadb8f0c5dc195cf50" start="20261227222800 +0000" stop="20261228001200 +0000">
     <title>Three the Hard Way</title>
     <desc>A record producer (Jim Brown), a PR man (Fred Williamson) and a black belt (Jim Kelly) in karate foil a racist plot to poison part of a city.</desc>
-  </programme>
-<programme channel="6a1610bebdf296985fd95603-6876f76054325376973fd314" start="20261226065413 +0000" stop="20261226072053 +0000">
-    <title>The Ghost And Mr. Panther / Cleopanthra</title>
-    <desc>Pinky unknowingly takes a job as a house sitter…at a haunted house!</desc>
   </programme>
 <programme channel="6a1610bebdf296985fd95603-6876f76054325376973fd314" start="20261226072053 +0000" stop="20261226074732 +0000">
     <title>Pink Encounters / Junkyard Pink Blues</title>
@@ -177807,14 +176865,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme channel="USBA300019WF" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title>Gay Discount</title>
-    <desc>Mr. Kim offers a gay discount at the store, while Mrs. Kim tries to find Janet a cool, Christian, Korean boyfriend.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_553382511_43_20241217T070213360Z_27_imageprocessorclient-tvplus-linear-5dc4fd45f6-szqc9.jpeg" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
 <programme channel="USBA300019WF" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title>Janets Photos</title>
     <desc>Mr. Kim gets competitive with Janet over who is the better photographer. When Jung applies for a promotion, it has a surprising effect on Mrs. Kim and Kimchee.</desc>
@@ -177829,14 +176879,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_1639650252_0_20250707T180328594Z_21_imageprocessorclient-tvplus-linear-d7c8c765b-kpk6m.jpeg" />
     <rating>
       <value>TV-PG</value>
-    </rating>
-  </programme>
-<programme channel="USBB3500003D6" start="20261226064500 +0000" stop="20261226071500 +0000">
-    <title>Oh Donna</title>
-    <desc>Alex befriends Donna, a young, unwed expectant mother from Elyse's natural-childbirth class.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_3858838362_7_20261204T063532154Z_141_imageprocessorclient-tvplus-linear-5c7d889c66-5kvcx.jpeg" />
-    <rating>
-      <value>TV-G</value>
     </rating>
   </programme>
 <programme channel="USBB3500003D6" start="20261226071500 +0000" stop="20261226074500 +0000">
@@ -184155,17 +183197,6 @@
     <category>Comedy</category>
     <category>Series</category>
   </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="ABCNewsSydney.au">
-    <title lang="en">ABC Evening News</title>
-    <sub-title lang="en">Saturday 26 December 2026</sub-title>
-    <desc lang="en">For the latest news as it happens ABC News is the home of breaking news, compelling stories and original reporting. Fiona Willan presents the day's top stories and updated news from across Australia and around the globe.</desc>
-    <category lang="en">News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/342330/image/334x188" />
-    <episode-num system="onscreen">E103</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="ABCNewsSydney.au">
     <title lang="en">Takeover Kalgoorlie</title>
     <desc lang="en">A rare insight into life in outback Australia, as six Kalgoorlie teenagers share their stories, aspirations and ideas during a transformative five-day youth summit. From the team behind ABC Heywire.</desc>
@@ -186634,15 +185665,6 @@
 <programme start="20261230220000 +0800" stop="20261230230000 +0800" channel="News24.au">
     <title lang="en">Late Edition (?)</title>
   </programme>
-<programme start="20261226062100 +0800" stop="20261226072500 +0800" channel="News24World.au">
-    <title lang="en">United Nations - Saturday 26 December 2026</title>
-    <desc lang="en">Saturday 26 December 2026. UN Secretary-General António Guterres held his annual year-end press conference at UN Headquarters in New York on December 16, 2026.</desc>
-    <category lang="en">News</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/14/10/42/15/78/40/68/84/21/64/14104215784068842164?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
 <programme start="20261226072500 +0800" stop="20261226084800 +0800" channel="News24World.au">
     <title lang="en">NASA - Saturday 26 December 2026</title>
     <desc lang="en">Saturday 26 December 2026. NASA leaders provided a Moon Base update in Johnson Space Center in Houston, Texas on December 21, 2026.</desc>
@@ -187139,9 +186161,6 @@
     <rating system="AU">
       <value>NC</value>
     </rating>
-  </programme>
-<programme start="20261226070000 +0800" stop="20261226073000 +0800" channel="News24Weather.au">
-    <title lang="en">Weekend Weather (?)</title>
   </programme>
 <programme start="20261226073000 +0800" stop="20261226080000 +0800" channel="News24Weather.au">
     <title lang="en">Weekend Weather (?)</title>
@@ -189461,17 +188480,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p23618219_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-<programme channel="TSN.3.ca2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">SC</title>
-    <sub-title lang="en">Top Plays of the Year</sub-title>
-    <desc lang="en">The top plays from 2026.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Anthology</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E35</episode-num>
-    <previously-shown /></programme>
 <programme channel="TSN.3.ca2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">SC</title>
     <sub-title lang="en">Top Games of the Year</sub-title>
@@ -190231,17 +189239,6 @@
     <category lang="en">Anthology</category>
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E8</episode-num>
-    <previously-shown /></programme>
-<programme channel="TSN.5.ca2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">SC</title>
-    <sub-title lang="en">Top Plays of the Year</sub-title>
-    <desc lang="en">The top plays from 2026.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Anthology</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E35</episode-num>
     <previously-shown /></programme>
 <programme channel="TSN.5.ca2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">SC</title>
@@ -191085,29 +190082,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E8</episode-num>
     <previously-shown /></programme>
-<programme channel="DW.HD.ca2" start="20261226070200 +0000" stop="20261226071500 +0000">
-    <title lang="en">Christmas Address</title>
-    <sub-title lang="en">German President Frank-Walter Steinmeier's Christmas address</sub-title>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34937787_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-<programme channel="DW.HD.ca2" start="20261226071500 +0000" stop="20261226073000 +0000">
-    <title lang="en">Sports Life</title>
-    <sub-title lang="en">The Inseparable Boxing Twins</sub-title>
-    <desc lang="en">Ukrainian twins Shota and Lomisi fled war and found a new home in Berlin. Now, the inseparable boxing brothers dream of Olympic gold for Germany. But one major obstacle remains: they need German passports.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Interview</category>
-    <category lang="en">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p24254413_b_h10_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-  </programme>
 <programme channel="DW.HD.ca2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Tomorrow Today</title>
     <sub-title lang="en">Bubble-net teamwork - how whales catch their lunch</sub-title>
@@ -195352,12 +194326,6 @@
     <category lang="de">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p21394635_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="teleSUR.ch" start="20261226070500 +0000" stop="20261226073000 +0000">
-    <title lang="es">Impacto Económico</title>
-    <desc lang="es">Las noticias más importantes del acontecer económico de América Latina y el mundo.</desc>
-    <date>2011</date>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p8523568bh10aa_BannerL1_W660.webp" />
-  </programme>
 <programme channel="teleSUR.ch" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="es">Síntesis</title>
     <sub-title lang="es">Crisis en Europa</sub-title>
@@ -196609,16 +195577,6 @@
     <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p514435ih8aa_Iconic_W660.webp" />
     <country lang="es">US</country>
   </programme>
-<programme start="20261226062500 +0000" stop="20261226072000 +0000" channel="Telemundo.co">
-    <title lang="es">La Doña</title>
-    <sub-title lang="es">Yesenia se redime</sub-title>
-    <desc lang="es">Yesenia y Lázaro hacen el amor. Altagracia y Mónica pelean por Saúl. La Doña le hace una amenaza velada a su padre. Mónica renuncia a La Fundación. Rafael planea difamar a Felipe.</desc>
-    <date>2017</date>
-    <episode-num system="onscreen">E55</episode-num>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
 <programme start="20261226072000 +0000" stop="20261226081500 +0000" channel="Telemundo.co">
     <title lang="es">La Doña</title>
     <sub-title lang="es">A mano</sub-title>
@@ -197370,21 +196328,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226070000 +0100" stop="20261226071000 +0100">
-    <title lang="cs">Zprávy</title>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226071000 +0100" stop="20261226071500 +0100">
-    <title lang="cs">Ruské nanotechnologie</title>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226071500 +0100" stop="20261226072500 +0100">
-    <title lang="cs">Astronautika</title>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226072500 +0100" stop="20261226073000 +0100">
-    <title lang="cs">Sport</title>
-  </programme>
-<programme channel="Russia.24.cz" start="20261226073000 +0100" stop="20261226073500 +0100">
-    <title lang="cs">Zprávy</title>
   </programme>
 <programme channel="Russia.24.cz" start="20261226073500 +0100" stop="20261226074500 +0100">
     <title lang="cs">Zprávy</title>
@@ -201698,16 +200641,6 @@
         <title lang="en">Live Event</title>
         <desc lang="en">Live Event</desc>
     </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="Cubavisión.Internacional.es">
-    <title lang="es">Cubanoticias</title>
-    <desc lang="es">Dedicado a informar sobre todo el acontecer noticioso de la Isla. De lunes a viernes usted se puede informar a través de reportajes, crónicas y entrevistas, sobre la realidad de la Cuba de hoy.</desc>
-    <date>2026</date>
-    <icon src="https://cdn.sincroguia.tv/storage/49646/208_2.jpg" />
-    <country lang="es">Cuba</country>
-    <rating system="ES">
-      <value>-1</value>
-    </rating>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="Cubavisión.Internacional.es">
     <title lang="es">Sin nada mediante</title>
     <desc lang="es">Programa de entrevistas que aborda a través del criterio de intelectuales cubanos, temas relacionados con el pensamiento histórico, social y científico, esenciales para la nación.</desc>
@@ -202527,13 +201460,6 @@
     <rating system="ES">
       <value>-1</value>
     </rating>
-  </programme>
-<programme channel="NHK.WORLD-JAPAN.fr" start="20261226070000 +0000" stop="20261226071000 +0000">
-    <title lang="fr">NHK Newsline</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15231922.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/8/15231888.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/8/15231865.jpg" />
   </programme>
 <programme channel="NHK.WORLD-JAPAN.fr" start="20261226071000 +0000" stop="20261226080000 +0000">
     <title lang="fr">J-flicks</title>
@@ -204908,22 +203834,6 @@
     <category lang="en">News</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch545_160_115" />
   </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="plex.tv.ION.plex">
-    <title lang="en">Cold as Balls</title>
-    <sub-title lang="en">Nerlens Noel &amp; Gabby Douglas</sub-title>
-    <desc lang="en">Nerlens Noel on switching teams and feet sizes while offering some interesting relationship advice; Gabby Douglas on why gymnasts are so short, what it takes to be an actor and about where she keeps her gold medals safe.</desc>
-    <date>2018</date>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">News</category>
-    <icon src="https://metadata-static.plex.tv/c/gracenote/c2e325f6629820277eb519be8afcf2d2.jpg" />
-    <episode-num system="onscreen">S1</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
-    </rating>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="plex.tv.ION.plex">
     <title lang="en">Cold as Balls</title>
     <sub-title lang="en">Lamar Odom &amp; Johnny Manziel</sub-title>
@@ -207102,18 +206012,6 @@
     <icon src="https://metadata-static.plex.tv/7/gracenote/7d3fad8a2eef37dfb32b1b3e5431803a.jpg" />
     <rating system="US">
       <value>TV-G</value>
-    </rating>
-  </programme>
-<programme start="20261226070700 +0000" stop="20261226073300 +0000" channel="plex.tv.Game.Show.Central.plex">
-    <title lang="en">Divided</title>
-    <sub-title lang="en">Divided 2009</sub-title>
-    <desc lang="en">"#Petty" This unique game show is as much about convincing others as it is about being right. Four strangers must debate and unanimously agree against a racing clock to answer questions including who is most likely to marry outside their race.</desc>
-    <date>2017</date>
-    <category lang="en">Daytime TV + Games</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1155-3203/2365595-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E2009</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
     </rating>
   </programme>
 <programme start="20261226073300 +0000" stop="20261226080000 +0000" channel="plex.tv.Game.Show.Central.plex">
@@ -209442,15 +208340,6 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="plex.tv.NBC.Sports.NOW.plex">
-    <title lang="en">NBA on NBC Highlights Factory</title>
-    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/0/gracenote/0a2927c2bba03b60866fe16cf2290f0c.jpg" />
-    <episode-num system="onscreen">S2 E17</episode-num>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="plex.tv.NBC.Sports.NOW.plex">
     <title lang="en">NBA on NBC Highlights Factory</title>
     <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
@@ -210705,19 +209594,6 @@
     <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-G</value>
-    </rating>
-  </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="plex.tv.Bounce.XL.plex">
-    <title lang="en">Family Time</title>
-    <sub-title lang="en">Thanks For The Ticket</sub-title>
-    <desc lang="en">Tony gets caught on the Bae Cam with another woman while Devin and Ebony battle it out in a bake off.</desc>
-    <date>2020</date>
-    <category lang="en">Sitcom</category>
-    <category lang="en">Bingeworthy</category>
-    <icon src="https://metadata-static.plex.tv/a/gracenote/a3208498b57f8dcc36099c7a62d9c760.jpg" />
-    <episode-num system="onscreen">S8 E8</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
     </rating>
   </programme>
 <programme start="20261226073000 +0000" stop="20261226100000 +0000" channel="plex.tv.Bounce.XL.plex">
@@ -213783,13 +212659,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="plex.tv.BBC.News.(North.America).plex">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>2026</date>
-    <icon src="https://metadata-static.plex.tv/f/gracenote/f0527239204291325874b6359444b839.jpg" />
-    <episode-num system="onscreen">S2026</episode-num>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="plex.tv.BBC.News.(North.America).plex">
     <title lang="en">China's Greatest Treasures</title>
     <sub-title lang="en">The Art Of The Garden</sub-title>
@@ -216286,19 +215155,6 @@
     <premiere lang="en" />
     <rating system="US">
       <value>TV-G</value>
-    </rating>
-  </programme>
-<programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="plex.tv.Willow.Sports.plex">
-    <title lang="en">Cricket Highlights</title>
-    <sub-title lang="en">South Africa vs Bangladesh - 2nd Test, Day 3</sub-title>
-    <desc lang="en">Cricket action and highlights from around the world.</desc>
-    <date>2022</date>
-    <category lang="en">Sports</category>
-    <icon src="http://tmsimg.com/assets/p223336_i_h8_ab.jpg?w=3840&amp;h=2160" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>TV-PG</value>
     </rating>
   </programme>
 <programme start="20261226073000 +0000" stop="20261226075000 +0000" channel="plex.tv.Willow.Sports.plex">
@@ -220870,28 +219726,6 @@
       <value>NR</value>
     </rating>
   </programme>
-<programme start="20261226070000 +0000" stop="20261226071200 +0000" channel="plex.tv.Euronews.plex">
-    <title lang="en">5 Minutes</title>
-    <desc lang="en">News stories of the moment.</desc>
-    <date>2023</date>
-    <category lang="en">News</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/90a58abb-b92e-4884-98ed-4b2524aaed56/Marc_Faron_-_Wurl_Plex_assets_AboutImg_1920x1080_EN.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-<programme start="20261226071200 +0000" stop="20261226073000 +0000" channel="plex.tv.Euronews.plex">
-    <title lang="en">News</title>
-    <desc lang="en">International and world news from a European perspective.</desc>
-    <date>2021</date>
-    <category lang="en">News</category>
-    <icon src="http://www.tmsimg.com/assets/p21167736_i_h8_ab.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226074200 +0000" channel="plex.tv.Euronews.plex">
     <title lang="en">5 Minutes</title>
     <desc lang="en">News stories of the moment.</desc>
@@ -224984,20 +223818,6 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-<programme start="20261226070000 +0000" stop="20261226071500 +0000" channel="plex.tv.FRANCE.24.plex">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.media-press-ssl.cloud/cc368af80ecf4d8cbfb33a18cf723055.jpg" />
-    <premiere lang="en" />
-  </programme>
-<programme start="20261226071500 +0000" stop="20261226073000 +0000" channel="plex.tv.FRANCE.24.plex">
-    <title lang="en">Arts24</title>
-    <desc lang="en">Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.media-press-ssl.cloud/3e359ad98d53428e98e2fc728fe70d33.jpg" />
-    <premiere lang="en" />
-  </programme>
 <programme start="20261226073000 +0000" stop="20261226074500 +0000" channel="plex.tv.FRANCE.24.plex">
     <title lang="en">News</title>
     <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
@@ -226818,9 +225638,6 @@
     <icon src="https://images.media-press-ssl.cloud/cc368af80ecf4d8cbfb33a18cf723055.jpg" />
     <premiere lang="en" />
   </programme>
-<programme start="20261226033000 -0600" stop="20261226073000 -0600" channel="Canal.Univisión.(Latinoamérica).sv">
-    <title lang="es">La desalmada</title>
-  </programme>
 <programme start="20261226073000 -0600" stop="20261226083000 -0600" channel="Canal.Univisión.(Latinoamérica).sv">
     <title lang="es">México de mil sabores</title>
   </programme>
@@ -226980,13 +225797,6 @@
   </programme>
 <programme start="20261228230000 -0600" stop="20261229000000 -0600" channel="Canal.Univisión.(Latinoamérica).sv">
     <title lang="es">Contacto deportivo</title>
-  </programme>
-<programme channel="Sky.News.HD.uk" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <category lang="en">News &amp; Documentary</category>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/80c1bdb6-12c0-47a9-8586-a10daa3ec2ee/16-9" />
   </programme>
 <programme channel="Sky.News.HD.uk" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Mornings</title>
@@ -228933,13 +227743,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p24485775_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-<programme channel="beIN.Sports.USA.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">2026 FIBA 3x3 AmeriCup</title>
-    <desc lang="en">Third place match.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34363088_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
 <programme channel="beIN.Sports.USA.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">2026 FIBA 3x3 AmeriCup</title>
     <category lang="en">Sports</category>
@@ -231022,22 +229825,6 @@
       <value>PG</value>
     </rating>
   </programme>
-<programme channel="Law.and.Crime.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Cops Reloaded</title>
-    <sub-title lang="en">Bumming Smokes</sub-title>
-    <desc lang="en">A car burglary is investigated; a vehicle is pulled over for an expired tag; the driver of a suspected stolen car is questioned; a neighborhood disturbance is probed.</desc>
-    <date>2013</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11953512_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E62</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
 <programme channel="Law.and.Crime.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Cops Reloaded</title>
     <sub-title lang="en">The Junkies Will Jones</sub-title>
@@ -232605,63 +231392,6 @@
     <rating system="Canadian Parental Rating">
       <value>14+</value>
     </rating>
-  </programme>
-<programme channel="truTV.HD.(Pacific).us2" start="20261226050000 +0000" stop="20261226073000 +0000">
-    <title lang="en">White Men Can't Jump</title>
-    <desc lang="en">Billy Hoyle (Woody Harrelson) is a white basketball hustler who banks on black players underestimating his skills on the court. When he pulls one over on Sidney Deane (Wesley Snipes), his victim sees a lucrative opportunity, and they become partners in the con game, plying their trade across the courts of Los Angeles. Meanwhile, Billy has to keep one step ahead of mobsters, to whom he owes money, while staying on the good side of his "Jeopardy!"-obsessed, motormouth wife (Rosie Perez).</desc>
-    <credits>
-      <actor>Wesley Snipes</actor>
-      <actor>Woody Harrelson</actor>
-      <actor>Rosie Perez</actor>
-      <director>Ron Shelton</director>
-    </credits>
-    <date>1992</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <icon src="http://dtil.tmsimg.com/assets/p13866_v_h8_ah.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Motion Picture Association">
-      <value>R</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>15</value>
-    </rating>
-    <rating system="UK Content Provider">
-      <value>15</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K16</value>
-    </rating>
-    <rating system="Ontario Film Authority">
-      <value>14A</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Film &amp; Publication Board">
-      <value>18</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="영상물등급위원회">
-      <value>15+</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>12</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>15 år</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
 <programme channel="truTV.HD.(Pacific).us2" start="20261226073000 +0000" stop="20261226100000 +0000">
     <title lang="en">White Men Can't Jump</title>
@@ -235677,88 +234407,6 @@
     <rating system="USA Parental Rating">
       <value>TVPG</value>
     </rating>
-  </programme>
-<programme channel="Bravo.(Pacific).us2" start="20261226050000 +0000" stop="20261226073000 +0000">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Under-appreciated and overburdened moms Amy, Kiki and Carla rebel against the challenges and expectations of the Super Bowl for moms: Christmas. As if creating the perfect holiday for their families isn't hard enough, they'll have to do it while hosting and entertaining their own respective mothers when they come to visit.</desc>
-    <credits>
-      <actor>Mila Kunis</actor>
-      <actor>Kristen Bell</actor>
-      <actor>Kathryn Hahn</actor>
-      <director>Jon Lucas</director>
-      <director>Scott Moore</director>
-    </credits>
-    <date>2017</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p13661830_v_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Motion Picture Association">
-      <value>R</value>
-    </rating>
-    <rating system="Alberta's Film Classification Board">
-      <value>14A</value>
-    </rating>
-    <rating system="Ontario Film Authority">
-      <value>14A</value>
-    </rating>
-    <rating system="Manitoba Film Classification Board">
-      <value>14A</value>
-    </rating>
-    <rating system="B.C. Film Classification Office">
-      <value>14A</value>
-    </rating>
-    <rating system="Saskatchewan Film and Video Classification Board">
-      <value>14A</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>15</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K12</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>15 år</value>
-    </rating>
-    <rating system="Arcom">
-      <value>-10</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>16</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>SAM 13</value>
-    </rating>
-    <rating system="Statens medieråd">
-      <value>Barntillåten</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>7</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>16</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>12</value>
-    </rating>
-    <rating system="영상물등급위원회">
-      <value>18+</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>4.0/10</value>
-    </star-rating>
   </programme>
 <programme channel="Bravo.(Pacific).us2" start="20261226073000 +0000" stop="20261226100000 +0000">
     <title lang="en">A Bad Moms Christmas</title>
@@ -247564,25 +246212,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p316456_b_h10_ad.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E1</episode-num>
     <previously-shown /></programme>
-<programme channel="Laff.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Family Feud Favorites</title>
-    <desc lang="en">"Family Feud" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.</desc>
-    <credits>
-      <actor>Steve Harvey</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30947082_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E44</episode-num>
-    <previously-shown />  <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-  </programme>
 <programme channel="Laff.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Family Feud Favorites</title>
     <desc lang="en">"Family Feud" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.</desc>
@@ -252150,16 +250779,6 @@
       <value>14</value>
     </rating>
   </programme>
-<programme channel="The.Nest.us2" start="20261226070000 -0500" stop="20261226073000 -0500">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-    <category lang="en">Paid Program</category>
-    <category lang="en">Shopping</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_ba.jpg" />
-    <previously-shown />  <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
-  </programme>
 <programme channel="The.Nest.us2" start="20261226073000 -0500" stop="20261226080000 -0500">
     <title lang="en">CSN Mint - 2027 Silver Eagles MS70 Early Release Presale</title>
     <desc lang="en">Be among the first to reserve the new 2027 Silver American Eagle! CSN Mint offers these stunning coins certified PERFECT MS70 by NGC, individually numbered out of 50,000. Don't miss this exclusive presale opportunity!</desc>
@@ -253166,17 +251785,6 @@
     <category lang="en">Paid Program</category>
     <category lang="en">Shopping</category>
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_ba.jpg" />
-    <previously-shown />  <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
-  </programme>
-<programme channel="Create.us2" start="20261226070000 -0500" stop="20261226073000 -0500">
-    <title lang="en">A Taste of History</title>
-    <sub-title lang="en">Dushi Delights &amp; Beachside Bites: Curacao, Caribbean</sub-title>
-    <desc lang="en">Chefs of Curaçao prepare stewed papaya, okra soup and stuffed Dutch cheese.</desc>
-    <category lang="en">Food</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p7845218_b_v8_aa.jpg" />
-    <episode-num system="onscreen">E1404</episode-num>
     <previously-shown />  <rating system="MPAA">
       <value>TVG</value>
     </rating>
@@ -254617,16 +253225,6 @@
       <value>TVG</value>
     </rating>
   </programme>
-<programme channel="Movies!.us2" start="20261226060000 -0500" stop="20261226073000 -0500">
-    <title lang="en">Laurel and Hardy</title>
-    <desc lang="en">The films and film shorts of Stan Laurel and Oliver Hardy.</desc>
-    <credits>
-      <actor>Oliver Hardy</actor>
-      <actor>Stan Laurel</actor>
-    </credits>
-    <category lang="en">Comedy</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p424797_b_v8_aj.jpg" />
-    <previously-shown /></programme>
 <programme channel="Movies!.us2" start="20261226073000 -0500" stop="20261226090000 -0500">
     <title lang="en">Blondie Takes a Vacation</title>
     <desc lang="en">Blondie (Penny Singleton), Dagwood (Arthur Lake), Baby Dumpling (Larry Simms) and Daisy help an elderly couple save their mountain resort.</desc>
@@ -255270,12 +253868,6 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-<programme channel="AdultSwim.com.Cartoon.Network.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Rick and Morty</title>
-    <sub-title lang="en">Claw and Hoarder: Special Ricktim's Morty</sub-title>
-    <desc lang="en">30. Morty gets a dragon in this one, broh. It's a wild ride, broh.</desc>
-    <episode-num system="onscreen">S4 E4</episode-num>
-  </programme>
 <programme channel="AdultSwim.com.Cartoon.Network.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Rick and Morty</title>
     <sub-title lang="en">The Ricklantis Mixup</sub-title>
@@ -255659,35 +254251,6 @@
     <sub-title lang="en">The Kids Run the Restaurant</sub-title>
     <desc lang="en">30.</desc>
     <episode-num system="onscreen">S3 E20</episode-num>
-  </programme>
-<programme channel="Universal.Action.us2" start="20261226062900 +0000" stop="20261226072300 +0000">
-    <title lang="en">The Incredible Hulk</title>
-    <sub-title lang="en">Prometheus</sub-title>
-    <desc lang="en">Trapped halfway through his transformation by meteor radiation, Banner and a blinded girl are taken to a research facility.</desc>
-    <credits>
-      <actor>Bill Bixby</actor>
-      <actor>Lou Ferrigno</actor>
-      <actor>Jack Colvin</actor>
-      <director>Kenneth Johnson</director>
-    </credits>
-    <date>1980</date>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Science fiction</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7894969_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E1 P1/2</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
   </programme>
 <programme channel="Universal.Action.us2" start="20261226072300 +0000" stop="20261226081700 +0000">
     <title lang="en">The Incredible Hulk</title>
@@ -258233,24 +256796,6 @@
     </rating>
     <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
       <value>12</value>
-    </rating>
-  </programme>
-<programme channel="CBS.Sports.Golazo.Network.us2" start="20261226064200 +0000" stop="20261226072200 +0000">
-    <title lang="en">Coast to Coast</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">From Los Angeles to New York and everything in between, Nico Cantor discovers the unique people, places, cultures and soccer communities that make the United States special.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34611547_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
     </rating>
   </programme>
 <programme channel="CBS.Sports.Golazo.Network.us2" start="20261226072200 +0000" stop="20261226080000 +0000">
@@ -272066,28 +270611,6 @@
       <value>-10</value>
     </rating>
   </programme>
-<programme channel="MGM+.HD.us2" start="20261226063500 +0000" stop="20261226072500 +0000">
-    <title lang="en">The Institute</title>
-    <sub-title lang="en">Break On Through</sub-title>
-    <desc lang="en">Our heroes head back into the lion's den; Luke, Tim and the crew grapple with an impossible decision.</desc>
-    <credits>
-      <actor>Ben Barnes</actor>
-      <actor>Mary-Louise Parker</actor>
-      <actor>Simone Miller</actor>
-      <director>Jack Bender</director>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34224712_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E7</episode-num>
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>MA 15+</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>A14</value>
-    </rating>
-  </programme>
 <programme channel="MGM+.HD.us2" start="20261226072500 +0000" stop="20261226082000 +0000">
     <title lang="en">The Institute</title>
     <sub-title lang="en">The Other Side</sub-title>
@@ -275455,19 +273978,6 @@
       <value>PG</value>
     </rating>
   </programme>
-<programme channel="Outdoor.Channel.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Wardens</title>
-    <sub-title lang="en">Pure Michigan</sub-title>
-    <desc lang="en">The state of Michigan is highlighted through a contest to win hunting licenses and over $4000 in prizes; officers also patrol during a summer boating festival and the firearm deer season.</desc>
-    <credits>
-      <actor>James Herron</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="en">Series</category>
-    <category lang="en">Outdoors</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25431176_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S8 E10</episode-num>
-    <previously-shown /></programme>
 <programme channel="Outdoor.Channel.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Wardens</title>
     <sub-title lang="en">Detroit River Walleye</sub-title>
@@ -278158,35 +276668,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p9426798_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E133</episode-num>
     <previously-shown /></programme>
-<programme channel="SNY.SportsNet.New.York.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-    <category lang="en">Consumer</category>
-    <category lang="en">Shopping</category>
-    <category lang="en">Variety</category>
-    <icon src="http://dtil.tmsimg.com/assets/p459763_b_h8_bq.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="SNY.SportsNet.New.York.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Best Mattress Topper Ever!</title>
     <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
@@ -279239,35 +277720,6 @@
     </rating>
     <rating system="Régie du cinéma">
       <value>G</value>
-    </rating>
-  </programme>
-<programme channel="Positiv.TV.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-    <category lang="en">Consumer</category>
-    <category lang="en">Shopping</category>
-    <category lang="en">Variety</category>
-    <icon src="http://dtil.tmsimg.com/assets/p459763_b_h8_bq.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
     </rating>
   </programme>
 <programme channel="Positiv.TV.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -280570,20 +279022,6 @@
       <value>PG</value>
     </rating>
   </programme>
-<programme channel="ABC.News.Live.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The Playlist</title>
-    <sub-title lang="en">Remi Wolf, Joy Crookes, and Jason Derulo</sub-title>
-    <desc lang="en">ABC News Live sits down one-on-one with some of music's most influential artists to hear the story behind the sound.</desc>
-    <credits>
-      <actor>Phil Lipof</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Interview</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25145791_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2</episode-num>
-    <previously-shown /></programme>
 <programme channel="ABC.News.Live.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">The Playlist</title>
     <sub-title lang="en">Tyla, Elena Rose and Jeezy</sub-title>
@@ -281791,12 +280229,6 @@
     <category lang="en">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p10880351_b_h8_ah.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E361</episode-num>
-    <previously-shown /></programme>
-<programme channel="NBC.Sports.Philadelphia.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
-    <desc lang="en">Trusted brand Jacuzzi Bath Remodel and interior designer Christina Hall share their secrets on how you can easily and affordably transform your bathroom into a gorgeous custom, safe, stylish space in 1 day! Call for a FREE quote &amp; installation.</desc>
-    <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30074472_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
 <programme channel="NBC.Sports.Philadelphia.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Paid Programming</title>
@@ -283117,30 +281549,6 @@
     <category lang="en">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p32207743_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="Circle.Country.us2" start="20261226052000 +0000" stop="20261226071300 +0000">
-    <title lang="en">Christmas Comes to Willow Creek</title>
-    <desc lang="en">Two feuding brothers (John Schneider, Tom Wopat) and one's teenage son spend four days in an 18-wheeler taking toys to Alaska.</desc>
-    <credits>
-      <actor>John Schneider</actor>
-      <actor>Tom Wopat</actor>
-      <actor>Hoyt Axton</actor>
-      <director>Richard Lang</director>
-    </credits>
-    <date>1987</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Drama</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10467_v_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Ontario Film Authority">
-      <value>G</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>4.0/10</value>
-    </star-rating>
-  </programme>
 <programme channel="Circle.Country.us2" start="20261226071300 +0000" stop="20261226074500 +0000">
     <title lang="en">Petticoat Junction</title>
     <sub-title lang="en">Kate's Recipe for Hot Rhubarb</sub-title>
@@ -288600,21 +287008,6 @@
     <category lang="en">Golf</category>
     <icon src="http://dtil.tmsimg.com/assets/p34583039_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="FS1.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">TMZ Sports</title>
-    <desc lang="en">Gossip and exclusive stories about athletes' personal lives.</desc>
-    <date>2014</date>
-    <category lang="en">Newsmagazine</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10455655_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-  </programme>
 <programme channel="FS1.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">TMZ Sports Weekend</title>
     <desc lang="en">Our news team constantly breaks exclusive stories featuring the biggest stars in sports.</desc>
@@ -289295,38 +287688,6 @@
     </rating>
     <rating system="USA Parental Rating">
       <value>TV14</value>
-    </rating>
-  </programme>
-<programme channel="Home.and.Garden.Television.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">My Lottery Dream Home</title>
-    <sub-title lang="en">Illinois Legacy Lake House</sub-title>
-    <desc lang="en">After receiving an inheritance, a couple decides to find a vacation property to honor her late mom, dad and brother; David Bromstad is called on to help find a lake house they all would have enjoyed together near Chicago.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <category lang="en">House/garden</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11547416_b_h8_bx.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S18 E16</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
     </rating>
   </programme>
 <programme channel="Home.and.Garden.Television.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -299491,34 +297852,6 @@
       <value>6</value>
     </rating>
   </programme>
-<programme channel="E!.Entertainment.Television.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Bad Girls Club</title>
-    <sub-title lang="en">Prank Wars Part 1: Party Girls Strike Back</sub-title>
-    <desc lang="en">The Hyenas fight back against the Party Girls' complaining; Cordelia spurns her fiancé.</desc>
-    <credits>
-      <actor>Tanisha Thomas</actor>
-      <actor>Neveen Ismael</actor>
-      <actor>Aimee Landi</actor>
-    </credits>
-    <date>2008</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7965307_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>16</value>
-    </rating>
-  </programme>
 <programme channel="E!.Entertainment.Television.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Bad Girls Club</title>
     <sub-title lang="en">Prank Wars Part 2: Mark Your Territory</sub-title>
@@ -302932,56 +301265,6 @@
     </rating>
     <star-rating system="TMS">
       <value>3.0/10</value>
-    </star-rating>
-  </programme>
-<programme channel="TNT.HD.(Pacific).us2" start="20261226050000 +0000" stop="20261226071500 +0000">
-    <title lang="en">A Christmas Story Christmas</title>
-    <desc lang="en">Ralphie reconnects with old friends when he returns to his childhood home in Indiana to give his kids a magical Christmas like the one he had growing up.</desc>
-    <credits>
-      <actor>Peter Billingsley</actor>
-      <actor>Erinn Hayes</actor>
-      <actor>River Drosche</actor>
-      <director>Clay Kaytis</director>
-    </credits>
-    <date>2022</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p22890130_v_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-    <rating system="Motion Picture Association">
-      <value>PG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="UK Content Provider">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>A10</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>PG</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>9</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>5.0/10</value>
     </star-rating>
   </programme>
 <programme channel="TNT.HD.(Pacific).us2" start="20261226071500 +0000" stop="20261226093000 +0000">
@@ -329536,87 +327819,6 @@
       <value>AL</value>
     </rating>
   </programme>
-<programme channel="Disney.Junior.HD.us2" start="20261226064500 +0000" stop="20261226071000 +0000">
-    <title lang="en">Bluey</title>
-    <sub-title lang="en">Pizza Girls; Tina; Whale Watching</sub-title>
-    <desc lang="en">Bluey and Bingo make mud pizzas; Bluey and Bingo's giant, invisible friend, Tina; Bluey promises her customer Bingo the best tour ever.</desc>
-    <credits>
-      <actor>David McCormack</actor>
-      <actor>Melanie Zanetti</actor>
-      <actor>Dan Brumm</actor>
-      <director>Joe Brumm</director>
-    </credits>
-    <date>2022</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animals</category>
-    <icon src="http://dtil.tmsimg.com/assets/p16030422_b_h10_az.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3</episode-num>
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>All</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
-<programme channel="Disney.Junior.HD.us2" start="20261226071000 +0000" stop="20261226073500 +0000">
-    <title lang="en">Bluey</title>
-    <sub-title lang="en">Wagon Ride; Taxi; The Beach</sub-title>
-    <desc lang="en">Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
-    <credits>
-      <actor>David McCormack</actor>
-      <actor>Melanie Zanetti</actor>
-      <actor>Dan Brumm</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="en">Series</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animals</category>
-    <icon src="http://dtil.tmsimg.com/assets/p16030422_b_h10_az.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1</episode-num>
-    <previously-shown />  <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>All</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="Disney.Junior.HD.us2" start="20261226073500 +0000" stop="20261226080000 +0000">
     <title lang="en">Mickey Mouse Clubhouse</title>
     <sub-title lang="en">Mickey's Farm Fun-Fair!</sub-title>
@@ -335885,39 +334087,6 @@
       <value>0</value>
     </rating>
   </programme>
-<programme channel="Discovery.Family.Channel.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Ugliest House in America</title>
-    <sub-title lang="en">The Ugly Southwest</sub-title>
-    <desc lang="en">Three homes in the Southwest duke it out for a chance at a $150,000 home makeover from designer Alison Victoria; it's between a shiny dome with a gross past, a former museum with a thing for skeletons and a castle held together with styrofoam.</desc>
-    <credits>
-      <actor>Retta</actor>
-    </credits>
-    <date>2023</date>
-    <category lang="en">Series</category>
-    <category lang="en">Home improvement</category>
-    <category lang="en">House/garden</category>
-    <category lang="en">Competition Reality</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21141140_b_h8_bd.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E3</episode-num>
-    <previously-shown />  <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
 <programme channel="Discovery.Family.Channel.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Ugliest House in America</title>
     <sub-title lang="en">Go West for Ugly</sub-title>
@@ -341537,74 +339706,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p22804235_b_h8_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E259</episode-num>
     <previously-shown /></programme>
-<programme channel="CMT.HD.us2" start="20261226043000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Steel Magnolias</title>
-    <desc lang="en">M'Lynn (Sally Field) is the mother of bride-to-be Shelby Eatenton (Julia Roberts), and as friend Truvy Jones (Dolly Parton) fixes the women's hair for the ceremony, they welcome a helping hand from aspiring beautician Annelle Dupuy DeSoto (Daryl Hannah). Diabetic Shelby has a health scare, which is averted but doesn't bode well for her hopes of having children. Time passes, and the women and their friends encounter tragedy and good fortune, growing stronger and closer in the process.</desc>
-    <credits>
-      <actor>Sally Field</actor>
-      <actor>Dolly Parton</actor>
-      <actor>Shirley MacLaine</actor>
-      <director>Herbert Ross</director>
-    </credits>
-    <date>1989</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy drama</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11977_v_h8_ag.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Motion Picture Association">
-      <value>PG</value>
-    </rating>
-    <rating system="British Board of Film Classification">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="UK Content Provider">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Ontario Film Authority">
-      <value>PG</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K12</value>
-    </rating>
-    <rating system="Statens medieråd">
-      <value>Barntillåten</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>7</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="영상물등급위원회">
-      <value>15+</value>
-    </rating>
-    <rating system="Alberta's Film Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Central Board of Film Certification">
-      <value>U</value>
-    </rating>
-    <star-rating system="TMS">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
 <programme channel="CMT.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">The Golden Girls</title>
     <sub-title lang="en">'Twas the Nightmare Before Christmas</sub-title>
@@ -346907,14 +345008,6 @@
       <value>0</value>
     </rating>
   </programme>
-<programme channel="Newsmax.TV.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Hope of the Season: The Tabernacle Choir</title>
-    <desc lang="en">Tony Award winner Ruthie Ann Miles and Hollywood icon Dennis Haysbert join The Tabernacle Choir for beloved Christmas carols and holiday favorites. Haysbert brings the nativity story to life with a powerful reading.</desc>
-    <date>2026</date>
-    <category lang="en">Special</category>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34901825_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
 <programme channel="Newsmax.TV.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Joy -- Christmas With the Tabernacle Choir</title>
     <desc lang="en">The Tabernacle Choir at Temple Square joins Michael Maliakel and Lesley Nicol in performing classical and popular Christmas music.</desc>
@@ -347687,12 +345780,6 @@
     <category lang="en">Talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p17825613_b_h10_ag.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E258</episode-num>
-    <previously-shown /></programme>
-<programme channel="Bloomberg.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">1776 Silver Rarities</title>
-    <desc lang="en">Collect every circulation dual date 1776-2026 denomination struck; each coin in this 10-Coin Silver Set is certified PF70UCAM in coveted First Day of Issue holders; included are some one-year only designs and strikes celebrating America's 250th.</desc>
-    <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33328777_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
 <programme channel="Bloomberg.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Rare 1920's Silver</title>
@@ -352395,16 +350482,6 @@
     <category lang="en">Technology</category>
     <icon src="http://dtil.tmsimg.com/assets/p32022277_b_h10_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E5</episode-num>
-    <previously-shown /></programme>
-<programme channel="CNN.International.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Visionaries</title>
-    <sub-title lang="en">Qatar</sub-title>
-    <desc lang="en">A spotlight on extraordinary individuals and inspiring leaders in the fields of art, technology and sport through their meaningful conversations.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Interview</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28649452_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E1</episode-num>
     <previously-shown /></programme>
 <programme channel="CNN.International.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">African Voices</title>
@@ -357883,26 +355960,6 @@
       <value>G</value>
     </rating>
   </programme>
-<programme channel="Revolt.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">Funny AF</title>
-    <sub-title lang="en">Papp Johnson &amp; Chey Bell</sub-title>
-    <desc lang="en">Papp Johnson talks about the pressures of being tall, working security at a sex party, and his boating fantasies.</desc>
-    <date>2020</date>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Standup</category>
-    <icon src="http://dtil.tmsimg.com/assets/p17885045_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E5</episode-num>
-    <previously-shown />  <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="Revolt.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">Funny AF</title>
     <sub-title lang="en">Chico Will &amp; Travis Blunt</sub-title>
@@ -359427,21 +357484,6 @@
       <value>TVMA</value>
     </rating>
   </programme>
-<programme channel="Galavision.Cable.Network.HD.us2" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="es">Simón dice</title>
-    <sub-title lang="es">Sacúdela bien</sub-title>
-    <desc lang="es">César no puede dormir bien debido a los ronquidos de Beatriz y Simón le aconseja que aplique el sacudón de almohada, pero al no funcionarle decide darle un almohadazo obteniendo un resultado inesperado.</desc>
-    <credits>
-      <actor>Arath de la Torre</actor>
-      <actor>Nora Salinas</actor>
-      <actor>Dalilah Polanco</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="es">Series</category>
-    <category lang="es">Comedy</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15906874_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <previously-shown /></programme>
 <programme channel="Galavision.Cable.Network.HD.us2" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="es">Simón dice</title>
     <sub-title lang="es">Aplica la persuasiva</sub-title>
@@ -362122,44 +360164,6 @@
     </rating>
     <rating system="Canadian Parental Rating">
       <value>14+</value>
-    </rating>
-  </programme>
-<programme channel="WGN-DT.us_locals1" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="en">The Goldbergs</title>
-    <sub-title lang="en">It's a Wonderful Life</sub-title>
-    <desc lang="en">Hoping to outdo the Kremp family, Beverly decides the Goldbergs must do an even better family holiday card; a prank war with Barry and JTP quickly spirals out of control.</desc>
-    <credits>
-      <actor>Wendi McLendon-Covey</actor>
-      <actor>Patton Oswalt</actor>
-      <actor>Sean Giambrone</actor>
-      <director>Eric Dean Seaton</director>
-    </credits>
-    <date>2019</date>
-    <category lang="en">Series</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9977319_b_h8_by.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S7 E10</episode-num>
-    <previously-shown />  <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K7</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>A14</value>
     </rating>
   </programme>
 <programme channel="WGN-DT.us_locals1" start="20261226073000 +0000" stop="20261226080000 +0000">
@@ -365683,13 +363687,6 @@
       <value>AL</value>
     </rating>
   </programme>
-<programme channel="WFXT-DT.us_locals1" start="20261226070500 +0000" stop="20261226073000 +0000">
-    <title lang="en">Boston 25 News at 11PM</title>
-    <desc lang="en">Coverage of major local news stories, breaking news and investigations you can't see anywhere else.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14045513_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
 <programme channel="WFXT-DT.us_locals1" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">The weekday news magazine takes an in-depth look at topics from politics to personal finance, featuring watchdog reports about government corruption and failures, consumer alerts and health care issues.</desc>
@@ -367112,35 +365109,6 @@
     <category lang="en">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p14045507_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="WSCV-DT.us_locals1" start="20261226070000 +0000" stop="20261226073000 +0000">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-    <category lang="es">Consumer</category>
-    <category lang="es">Shopping</category>
-    <category lang="es">Variety</category>
-    <icon src="http://dtil.tmsimg.com/assets/p459763_b_h8_bs.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-  </programme>
 <programme channel="WSCV-DT.us_locals1" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="es">Muévete sin dolor ¿Rigidez? Solución desde la raíz</title>
     <desc lang="es">JointGel actúa en el origen de la rigidez, no solo en los síntomas. Ayuda a reconstruir cartílago, fortalecer tejidos y recuperar un movimiento cómodo para seguir activo.</desc>
