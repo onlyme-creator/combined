@@ -1,12 +1,12 @@
-Combined build report — 2026-12-27 20:40 UTC
+Combined build report — 2026-12-28 05:32 UTC
 
-Entries in playlist : 624  (281 live events, 343 channels)
-Guide               : 308 channels, 22134 programmes
+Entries in playlist : 622  (303 live events, 319 channels)
+Guide               : 273 channels, 24173 programmes
 
 ENTRIES ADDED PER SOURCE
-  Full: 278
-  Mirror: 286
-  myt1: 60
+  Full: 141
+  Mirror: 420
+  myt1: 61
 
 SOURCES
   [playlist] Full: OK
@@ -16,57 +16,23 @@ SOURCES
   [guide] Mirror: OK
   [guide] myt1: OK
 
-CHANNEL IDS WITH NO CURRENT GUIDE DATA (65)
+CHANNEL IDS WITH NO CURRENT GUIDE DATA (31)
   - 5c5c2b9d8002db3c3e0b1c6d
-  - 5d51ddf0369acdb278dfb05e
-  - 6176fd25e83a5f0007a464c9
   - 62e9145ec07f2a00070e68dc
   - 62e9186f8b685d000773cf58
   - 63da365f60bc8f0008a50f44
   - 6512ec9f3a0d700008db4f0c
-  - 6549337183595c000815ad05
-  - 654933ac986ad20008a1f406
   - 65e977a618036500082ec972
-  - 666b265722acab000885c6aa
   - 6675c713fc3a46000863dde7
   - 66f6b6baac1a1890ef197a4b
   - 677fafd91da79bfe4fb0b4ec
   - 678aa104680721c77c506746
-  - 68758038552299d2b08162e3
   - 68e8fd7c3ede4398bc69af93
   - 693bf37b75432d022c85ef01
-  - ABC.National.Feed.us2
-  - Antenna.TV.us2
-  - BET.Her.us2
-  - Bravo.HD.us2
   - CBS (WTVR) Richmond, VA HD.us
-  - CBS.Streaming.SD.East.feed.us2
-  - Cinemax.HD.us2
-  - FS1.Fox.Sports.1.HD.us2
-  - FS2.HD.us2
   - Freeform.us
-  - Grit.us2
-  - HBO.West.us2
-  - HBO2.HD.us2
-  - ION.Television.HD.us2
-  - Investigation.Discovery.HD.(Pacific).us2
-  - KTBC-DT.us_locals1
-  - MLB.Network.HD.us2
-  - MSNBC.HD.us2
-  - NBC.Sports.Now.us2
-  - Paramount+.with.Showtime.HD.us2
-  - Showtime.Extreme.HD.us2
-  - Stories.by.AMC.us2
-  - TV.Land.HD.us2
-  - TV.ONE.HD.us2
   - TomAndJerry.noepg
-  - US1800014CG
-  - Vice.us2
-  - WFLD-DT.us_locals1
-  - WPIX-DT.us_locals1
-  - WPXI-DT.us_locals1
   - WU077541
-  - WWBT-DT.us_locals1
   - a90a91570ce0536cbb22b591ad7e0da2
   - plex.tv.AMC.Thrillers.plex
   - plex.tv.Ancient.Aliens.plex
