@@ -2,7 +2,11 @@
 """
 combine.py — merges finished playlists + guides from several repos into one.
 
-Sources (edit below): Full, Mirror, and myt1.
+Sources (edit below):
+  Mirror — every channel and live event
+  myt1   — your extra channels (24-7 / Pluto / famelack list) that Mirror does not have,
+           plus backup streams for ESPN / ESPN2 / ESPNU / NFL Network (added as "(Alt)")
+  A channel that is already in an earlier source (same name) is skipped.
 Outputs: playlist.m3u, epg.xml, epg.xml.gz, report.txt
 Runs on GitHub Actions — nothing to run on your desktop.
 """
@@ -22,14 +26,18 @@ import requests
 # ─────────────────────────────────────────────────────────────────────────────
 
 PLAYLIST_SOURCES = [
-    ("Full",   "https://raw.githubusercontent.com/onlyme-creator/full/main/playlist.m3u"),
-    ("Mirror", "https://raw.githubusercontent.com/onlyme-creator/mirror/refs/heads/main/playlist.m3u"),
-    ("myt1",   "https://raw.githubusercontent.com/onlyme-creator/myt1/refs/heads/main/playlist.m3u"),
-    # ← add more ("Name", "raw playlist URL") lines here
+    # (name, raw playlist URL, filter)   filter = None keeps everything
+    ("Mirror", "https://raw.githubusercontent.com/onlyme-creator/mirror/refs/heads/main/playlist.m3u", None),
+
+    # myt1 now holds only the channels you want from it, so everything is kept.
+    # Safety: entries on providers with dead/expired logins are never copied.
+    ("myt1", "https://raw.githubusercontent.com/onlyme-creator/myt1/refs/heads/main/playlist.m3u", {
+        "exclude_hosts": ["rocketdns.info", "kstv.us"],
+    }),
+    # ← add more ("Name", "raw playlist URL", filter-or-None) lines here
 ]
 
 EPG_SOURCES = [
-    ("Full",   "https://raw.githubusercontent.com/onlyme-creator/full/main/epg.xml"),
     ("Mirror", "https://raw.githubusercontent.com/onlyme-creator/mirror/main/epg.xml.gz"),
     ("myt1",   "https://raw.githubusercontent.com/onlyme-creator/myt1/refs/heads/main/shrunk_epg.xml"),
     # ← add more ("Name", "raw EPG URL") lines here (.xml or .xml.gz)
@@ -37,7 +45,7 @@ EPG_SOURCES = [
 
 # Channels where a second source's DIFFERENT stream is kept as "(Alt)".
 # Every other duplicate is dropped (first source wins).
-ALT_CHANNELS = ["ESPN", "NFL Network"]
+ALT_CHANNELS = ["ESPN", "ESPN2", "ESPNU", "NFL Network"]
 MAX_ALTS     = 2
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -110,6 +118,26 @@ def set_group(extinf, group):
     return re.sub(r"^(#EXTINF:\S+)", rf'\g<1> group-title="{group}"', extinf, count=1)
 
 
+FILTER_LOG = {}   # source name -> {"kept": [...], "skipped": [...]}
+
+
+def keep_entry(e, rule):
+    if not rule:
+        return True
+    url = e["url"].lower()
+    if any(h in url for h in rule.get("exclude_hosts", [])):
+        return False
+    if not any(k in rule for k in ("hosts", "id_regex", "name_regex", "names")):
+        return True
+    if any(h in url for h in rule.get("hosts", [])):
+        return True
+    if rule.get("id_regex") and re.search(rule["id_regex"], e["id"]):
+        return True
+    if rule.get("name_regex") and re.search(rule["name_regex"], e["name"], re.I):
+        return True
+    return norm(e["name"]) in {norm(n) for n in rule.get("names", [])}
+
+
 def parse_playlist(text):
     """Yield dicts: extinf line, option lines (#EXTVLCOPT etc.), stream url."""
     lines = [l.strip() for l in text.splitlines()]
@@ -146,13 +174,24 @@ def combine_playlists():
     entries, by_key = [], {}
     added = {}
     alt_norm = {norm(n) for n in ALT_CHANNELS}
-    for name, url in PLAYLIST_SOURCES:
+    names_seen = set()
+    for name, url, rule in PLAYLIST_SOURCES:
+        prev_names = set(names_seen)   # names from EARLIER sources only
         print(f"[INFO] playlist: {name}")
         data = fetch("playlist", name, url)
         added[name] = 0
+        FILTER_LOG[name] = {"kept": [], "skipped": []}
         if data is None:
             continue
         for e in parse_playlist(data.decode("utf-8", errors="replace")):
+            if not keep_entry(e, rule):
+                FILTER_LOG[name]["skipped"].append(e["name"])
+                continue
+            if norm(e["name"]) in prev_names and norm(e["name"]) not in alt_norm:
+                FILTER_LOG[name]["skipped"].append(e["name"] + " (already in an earlier source)")
+                continue
+            FILTER_LOG[name]["kept"].append(e["name"])
+            names_seen.add(norm(e["name"]))
             e["extinf"] = re.sub(r'\s*tvg-chno="[^"]*"', "", e["extinf"])  # numbers clash between repos
             is_live = attr(e["extinf"], "group-title").strip().lower() == LIVE_GROUP.lower()
             e["extinf"] = set_group(e["extinf"], LIVE_GROUP if is_live else TV_GROUP)
@@ -240,6 +279,11 @@ def write_report(entries, added, chans, n_prog, have):
            "ENTRIES ADDED PER SOURCE"]
     out += [f"  {n}: {c}" for n, c in added.items()]
     out += ["", "SOURCES"] + [f"  [{k}] {n}: {s}" for k, n, s in LOG]
+    for n, d in FILTER_LOG.items():
+        if d["skipped"]:
+            out += ["", f"{n}: kept {len(d['kept'])}, skipped {len(d['skipped'])}",
+                    "  KEPT: " + "; ".join(d["kept"]),
+                    "  SKIPPED: " + "; ".join(d["skipped"])]
     out += ["", f"CHANNEL IDS WITH NO CURRENT GUIDE DATA ({len(no_guide)})"]
     out += [f"  - {i}" for i in no_guide[:100]] or ["  none"]
     with open(OUT_REPORT, "w", encoding="utf-8") as fh:
