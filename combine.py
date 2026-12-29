@@ -138,18 +138,15 @@ def keep_entry(e, rule):
     return norm(e["name"]) in {norm(n) for n in rule.get("names", [])}
 
 
-from urllib.parse import quote
-
-
 def parse_playlist(text):
-    """Yield dicts: extinf line, option lines, stream url (converting #EXTVLCOPT headers to | pipes)."""
+    """Yield dicts: extinf line, option lines (#EXTVLCOPT etc.), stream url."""
     lines = [l.strip() for l in text.splitlines()]
     i = 0
     while i < len(lines):
         if not lines[i].startswith("#EXTINF"):
             i += 1
             continue
-        extinf, opts, pipe_headers, url = lines[i], [], [], ""
+        extinf, opts, url = lines[i], [], ""
         j = i + 1
         while j < len(lines):
             l = lines[j]
@@ -157,20 +154,6 @@ def parse_playlist(text):
                 j += 1
             elif l.startswith("#EXTINF"):
                 break
-            elif l.startswith("#EXTVLCOPT:"):
-                opt = l.split(":", 1)[1]
-                if opt.startswith("http-referrer="):
-                    val = quote(opt.split("=", 1)[1], safe=":/")
-                    pipe_headers.append(f"Referer={val}")
-                elif opt.startswith("http-origin="):
-                    val = quote(opt.split("=", 1)[1], safe=":/")
-                    pipe_headers.append(f"Origin={val}")
-                elif opt.startswith("http-user-agent="):
-                    val = quote(opt.split("=", 1)[1], safe="")
-                    pipe_headers.append(f"User-Agent={val}")
-                else:
-                    opts.append(l)
-                j += 1
             elif l.startswith("#"):
                 opts.append(l)
                 j += 1
@@ -179,12 +162,9 @@ def parse_playlist(text):
                 j += 1
                 break
         if url:
-            if pipe_headers and "|" not in url:
-                url = url + "|" + "&".join(pipe_headers)
             yield {"extinf": extinf, "opts": opts, "url": url,
                    "id": attr(extinf, "tvg-id"), "name": disp(extinf)}
         i = j
-
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 4.  COMBINE PLAYLISTS
