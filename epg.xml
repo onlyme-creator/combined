@@ -466677,18 +466677,6 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-<programme start="20261228033200 +0000" stop="20261228035900 +0000" channel="plex.tv.Pink.Panther.plex">
-    <title lang="en">The Pink Panther Show</title>
-    <sub-title lang="en">Slink Pink / Canadian Can Can / Pink-A-Rella</sub-title>
-    <desc lang="en">Three classic cartoons with the Pink Panther, the Inspector and friends!</desc>
-    <date>1969</date>
-    <category lang="en">Classic tv</category>
-    <icon src="https://assets.fanart.tv/fanart/the-pink-panther-show-1969-61d452f819e6e.jpg" />
-    <episode-num system="onscreen">S1 E129</episode-num>
-    <rating system="US">
-      <value>TV-G</value>
-    </rating>
-  </programme>
 <programme start="20261228035900 +0000" stop="20261228042600 +0000" channel="plex.tv.Pink.Panther.plex">
     <title lang="en">The Pink Panther Show</title>
     <sub-title lang="en">In The Pink Of The Night / London Derriere / Think Before You Pink</sub-title>
