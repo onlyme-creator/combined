@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+from urllib.parse import unquote
 
 import requests
 
@@ -66,6 +67,10 @@ MIN_ENTRIES  = 50     # safety net: fewer than this → keep the previous files
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                          "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
 LOG = []   # (kind, name, status)
+
+# Stream headers written as  url|Referer=..&Origin=..&User-Agent=..  are rewritten
+# as #EXTVLCOPT lines, which is the form the player understands.
+HEADER_OPTS = {"referer": "http-referrer", "origin": "http-origin", "user-agent": "http-user-agent"}
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 3.  HELPERS
@@ -161,6 +166,15 @@ def parse_playlist(text):
                 url = l
                 j += 1
                 break
+        if url and "|" in url and url.lower().startswith(("http://", "https://")):
+            url, _, hdr = url.partition("|")
+            for pair in hdr.split("&"):
+                k, _, v = pair.partition("=")
+                key = HEADER_OPTS.get(k.strip().lower())
+                if key and v:
+                    opt = f"#EXTVLCOPT:{key}={unquote(v)}"
+                    if opt not in opts:
+                        opts.append(opt)
         if url:
             yield {"extinf": extinf, "opts": opts, "url": url,
                    "id": attr(extinf, "tvg-id"), "name": disp(extinf)}
