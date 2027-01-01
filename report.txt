@@ -1,10 +1,10 @@
-Combined build report — 2027-01-01 12:51 UTC
+Combined build report — 2027-01-01 22:16 UTC
 
-Entries in playlist : 375  (114 live events, 261 channels)
-Guide               : 245 channels, 21644 programmes
+Entries in playlist : 393  (132 live events, 261 channels)
+Guide               : 244 channels, 20817 programmes
 
 ENTRIES ADDED PER SOURCE
-  Mirror: 286
+  Mirror: 304
   myt1: 89
 
 SOURCES
@@ -17,9 +17,11 @@ myt1: kept 89, skipped 9
   KEPT: Alfred Hitchcock Presents; AMC Thrillers; Ancient Aliens; Beverly Hillbillies; Beyond the Gates; CBS News; Chappelle Show; Classic TV Crime Drama; Dragonball Z; Ebony TV Drama; ESPN; ESPN2; ESPNU; In The Heat of The Night; Law and Order; Love and Hip Hop; Matlock; Murder She Wrote; NFL Network; PBS Nature; Quantum Leap; Stargate; Stories by AMC; Taxi; The Andy Griffith Show; The First 48; The Love Boat; The Outer Limits; The Twilight Zone; The Walking Dead by AMC; The Walking Dead Universe; The X-Files; Tom and Jerry; Transformers TV; TV Land Sitcoms; TV One Crime and Justice; Pink Panther; Afroland AfroKiddos; AfroLand Black Experience; AfroLand Comedy; AfroLand Crime; Afroland Documentary; AfroLand Drama; AfroLand Faith; AfroLand Family; Afroland Featured; AfroLand Nollywood; AfroLand Romance; AfroLand Thriller; Afroland Top 10; AfroLandTV; Elevation Church; Lifetime Movie Favorites; Lifetime Movies Love & Drama; NBC 13 Albany NY (WNYT); TCM East; TCM West; TNT East; Little House on the Prairie; TVOne Stars and Stories; Pink Panther; BET x Tyler Perry Comedy; BET x Tyler Perry Drama; CBS 6 Richmond VA (WTVR); Ebony TV by Lionsgate; get TV; PBS Genealogy; Tales from the Crypt; TV Land Drama; TV One Crime & Justice; Cheers; Classic Movie Westerns; Classic Movies Channel; Classic TV Comedy; Classic TV Drama; I Love Lucy; Mission Impossible; Nip/Tuck; Perry Mason; Star Trek: Deep Space Nine; Star Trek: Enterprise; Star Trek: The Motion Pictures; Star Trek: The Next Generation; Star Trek: Voyager; Pam Grier's Soul Flix; Stargate by MGM; The Carol Burnett Show; Wu Tang Collection; OuterSphere
   SKIPPED: Bounce XL (already in an earlier source); Game Show Central (already in an earlier source); NBC News NOW (already in an earlier source); NBC Sports NOW (already in an earlier source); NickToons (already in an earlier source); MS NOW (already in an earlier source); TNT West (already in an earlier source); Court TV (already in an earlier source); PBS Kids (already in an earlier source)
 
-CHANNEL IDS WITH NO CURRENT GUIDE DATA (19)
+CHANNEL IDS WITH NO CURRENT GUIDE DATA (21)
   - 5ceahFJq3BURXA
   - 6675c713fc3a46000863dde7
+  - 6675c88da1d7ad00084762cb
+  - 6913e381b6bf26bb6e798c13
   - 8GpJkh6fPfAEfS
   - 8leebag5ijrpWA
   - ApGiLjWqppPA0I
