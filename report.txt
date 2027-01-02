@@ -1,10 +1,10 @@
-Combined build report — 2027-01-01 22:16 UTC
+Combined build report — 2027-01-02 06:20 UTC
 
-Entries in playlist : 393  (132 live events, 261 channels)
-Guide               : 244 channels, 20817 programmes
+Entries in playlist : 464  (183 live events, 281 channels)
+Guide               : 262 channels, 24888 programmes
 
 ENTRIES ADDED PER SOURCE
-  Mirror: 304
+  Mirror: 375
   myt1: 89
 
 SOURCES
